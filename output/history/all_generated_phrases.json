@@ -24663,7 +24663,399 @@
       "transliteration": "Jeg VÆLger KOMfort frem for perFEKtion i DAG",
       "category": "Happiness",
       "generated_at": "2026-11-28T11:35:04.337900"
+    },
+    {
+      "english": "I see your point, but not convinced.",
+      "danish": "Jeg kan godt se dit punkt, men jeg er ikke overbevist.",
+      "transliteration": "Jeg kan GODT se dit PUNKT, men jeg er ikke o-ver-be-VIST.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Absolutely, I agree, especially on that.",
+      "danish": "Helt sikkert, jeg er enig, især om det.",
+      "transliteration": "Helt SIKKERT, jeg er ENIG, især om DET.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I don’t think that’s the right move.",
+      "danish": "Jeg tror ikke, det er den rigtige beslutning.",
+      "transliteration": "Jeg TROR ikke, det er den RIG-tige B E SLU T NING.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Fair enough, I can go along.",
+      "danish": "Det er rimeligt, jeg kan godt gå med.",
+      "transliteration": "Det er RIMeligt, jeg kan godt GÅ med.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I’m not fully sold on this.",
+      "danish": "Jeg er ikke helt overbevist om det her.",
+      "transliteration": "Jeg er ikke HELT o-ver-be-VIST om det her.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Yes, that’s exactly what I meant.",
+      "danish": "Ja, det er præcis det, jeg mente.",
+      "transliteration": "Ja, det er PRÆCIS det, jeg MEIN-te.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Let’s agree on the main point.",
+      "danish": "Lad os blive enige om hovedpointen.",
+      "transliteration": "Lad os blive ENIGE om HØV-ed-pointen.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Joy is showing up for me",
+      "danish": "Glæden dukker op hos mig",
+      "transliteration": "GLÆDen dUKker OP hos mig",
+      "category": "Joy",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I can feel the happiness in me",
+      "danish": "Jeg kan mærke glæden i mig",
+      "transliteration": "jeg kan MÆRke GLÆDen i mig",
+      "category": "Joy",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "This small win makes me beam",
+      "danish": "Den lille sejr får mig til at stråle",
+      "transliteration": "den lille SEJR får MIG til at STRÅLe",
+      "category": "Joy",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Good news has my heart singing",
+      "danish": "Gode nyheder får mit hjerte til at synge",
+      "transliteration": "GODe NYHEDer får MIT HJERte til at SINGe",
+      "category": "Joy",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I’m letting this good mood stay",
+      "danish": "Jeg lader den gode stemning blive",
+      "transliteration": "jeg laDER den GODe STEMning bliVe",
+      "category": "Joy",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "My shoulders drop, and joy rises",
+      "danish": "Mine skuldre falder, og glæden stiger",
+      "transliteration": "miNE SKULdre FALder, og GLÆDen STIger",
+      "category": "Joy",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Something in me feels wonderfully light",
+      "danish": "Noget i mig føles helt let",
+      "transliteration": "NOGet i mig FØles HELt LET",
+      "category": "Joy",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Give it time, no more pressure.",
+      "danish": "Giv det tid, ingen ekstra pres.",
+      "transliteration": "GI' det tid, in-gen EK-stra PRES.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "We can wait, then move together.",
+      "danish": "Vi kan vente, og så gør vi det sammen.",
+      "transliteration": "VI kan VEN-te, og SÅ gør vi det SAM-men.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Let’s not rush that message response.",
+      "danish": "Lad os ikke skynde os med at svare.",
+      "transliteration": "LAD os IK-ke SKYn-de os med at SVARE.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Slow is okay, steady beats fast.",
+      "danish": "Langsomt er helt fint, ro slår hurtig.",
+      "transliteration": "LANG-somt er HELT fint, ROS slår HUR-tig.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I’ll hold steady, even if it drags.",
+      "danish": "Jeg holder fast, også selv om det trækker.",
+      "transliteration": "JEG HOL-der FAST, ÅOgså SELV om det TRÆK-ker.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "It’s fine to pause and regroup.",
+      "danish": "Det er helt ok at holde pause og samle dig igen.",
+      "transliteration": "DET er HELT ok at HOL-de PAU-se og SAM-le dig I-gæn.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Breathe out, then try again calmly.",
+      "danish": "Pust ud, og prøv igen roligt.",
+      "transliteration": "PUST UD, og PRØV iGEN ro-LIGT.",
+      "category": "Patience",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I love hearing local holiday stories.",
+      "danish": "Jeg elsker at høre lokale historier om helligdage.",
+      "transliteration": "Jeg ELsker at HORe lokale HISToRier om hel-liDage.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Do people dress up for festivals?",
+      "danish": "Klæder folk sig pænt på festivaler?",
+      "transliteration": "KlædER folk sig PÆNT på FES tiVALer?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "What’s the usual etiquette at weddings?",
+      "danish": "Hvad er den typiske etikette til bryllupper?",
+      "transliteration": "Hvad er den TY pi ske eTIKette til BRyLUper?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I noticed people exchange flowers here.",
+      "danish": "Jeg lagde mærke til, at man udveksler blomster her.",
+      "transliteration": "Jeg lag-de MÆRke til, at MAN udVeksler BLOmster her.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Is there a common way to toast?",
+      "danish": "Er der en almindelig måde at skåle på?",
+      "transliteration": "ER der en ALmindelig MÅde at SKÅle på?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Should I clap at the right time?",
+      "danish": "Skal jeg klappe på det rigtige tidspunkt?",
+      "transliteration": "Skal jeg KLAPpe på det RIGti ge TIDspunkt?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Do people sing together during events?",
+      "danish": "Synger folk sammen under arrangementer?",
+      "transliteration": "SYnger folk samMEN un-der ar-RAngementer?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "What a blustery morning, right?",
+      "danish": "Hvilken blæsende morgen, hva’?",
+      "transliteration": "Hvilken blÆSende morgen, hva?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "The sun is out, finally!",
+      "danish": "Solen er fremme, endelig!",
+      "transliteration": "Solen er FREmme, ENdelig!",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "It smells like rain in the air.",
+      "danish": "Det dufter som regn i luften.",
+      "transliteration": "Det DUfter som REGn i luften.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Is it getting warmer, or am I?",
+      "danish": "Bliver det varmere, eller er det mig?",
+      "transliteration": "BLiver det VARmere, eller er det MIG?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I love this quiet, misty weather.",
+      "danish": "Jeg elsker det stille, disede vejr.",
+      "transliteration": "JeG ELSker det STILle, DIseDE vejr.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "That breeze feels chilly on my neck.",
+      "danish": "Den brise føles kold ved min nakke.",
+      "transliteration": "Den BRise Føles KOLD ved min NAKke.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Clouds are moving fast, don’t you think?",
+      "danish": "Skyerne flytter sig hurtigt, ikke?",
+      "transliteration": "SKyerne flytter sig HURtigt, IKke?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I keep a small idea list",
+      "danish": "Jeg skriver små idéer ned i en liste.",
+      "transliteration": "Jeg SKRIver små IDeer ned i en LISTe.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Let your draft be a doorway",
+      "danish": "Giv dit udkast lov til at være en dør ind til noget nyt.",
+      "transliteration": "Giv dit UDKAST lov til at VÆre en DØR ind til NOget NYT.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I ask, what would delight me?",
+      "danish": "Jeg spørger mig selv, hvad der ville glæde mig.",
+      "transliteration": "Jeg SPØrger mig SELV, hvad der VI",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Today I create with one constraint",
+      "danish": "I dag skaber jeg med én klar begrænsning.",
+      "transliteration": "I DAG SKABer jeg med én KLAR beGRÆnsning.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I turn mistakes into raw material",
+      "danish": "Jeg vender fejl til råt materiale.",
+      "transliteration": "Jeg VENDer FEJL til råt MAteriAle.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I make something before I analyze",
+      "danish": "Jeg laver noget først, og analyserer bagefter.",
+      "transliteration": "Jeg LAVER NOget førST, og ANaLYserer BAgefter.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I choose curiosity over looking smart",
+      "danish": "Jeg vælger nysgerrighed frem for at se klog ud.",
+      "transliteration": "Jeg VÆlger NYSgerRIghed frem for at se KLOG ud.",
+      "category": "Creativity",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I come back to my breath.",
+      "danish": "Jeg vender tilbage til min vejrtrækning.",
+      "transliteration": "Jeg VENDER tilbage til MIN VEJRTRAEKning.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "My shoulders can rest, right now.",
+      "danish": "Mine skuldre må gerne hvile nu.",
+      "transliteration": "MIne SKUldre maa gerne HVILE NU.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I set boundaries with kindness.",
+      "danish": "Jeg sætter grænser med venlighed.",
+      "transliteration": "Jeg SAETter GRAEnser med VENlighed.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I stop chasing, and I feel.",
+      "danish": "Jeg holder op med at jage, og mærker det.",
+      "transliteration": "Jeg HOLder OP med at JAge, og MAerker det.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Peace starts when I unclutter my mind.",
+      "danish": "Freden begynder, når jeg rydder tankerne.",
+      "transliteration": "Freden BEgynder, NAar jeg RYdder TANkerne.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I trust myself to handle today.",
+      "danish": "Jeg stoler på mig selv, jeg klarer dagen.",
+      "transliteration": "Jeg STOLer Paa mig SELV, jeg KLaRer Dagen.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "No drama, I choose softness.",
+      "danish": "Ingen drama, jeg vælger blødhed.",
+      "transliteration": "INgen DRaaMA, jeg VAELger BLOEDhed.",
+      "category": "Inner Peace",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I think my flight was gate-changed.",
+      "danish": "Jeg tror, mit fly fik ændret gate.",
+      "transliteration": "JEK tror, MIT fly fik EN-dret gate",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Do I have enough time to connect?",
+      "danish": "Har jeg nok tid til at skifte fly?",
+      "transliteration": "har JEg nok tid til at SKIF-te fly?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Is there a lounge I can enter?",
+      "danish": "Findes der en lounge, jeg kan komme ind i?",
+      "transliteration": "FIN-des der en LOUNGE, jeg kan KOM-me ind i?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "I need help with my wheelchair.",
+      "danish": "Jeg har brug for hjælp til min kørestol.",
+      "transliteration": "JEK har BRUG for HELP til min KØ-re-stol",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Where are the toilets near here?",
+      "danish": "Hvor finder jeg toilettet i nærheden?",
+      "transliteration": "VOIR fin-der JEg toi-LET-tet i NÆr-HE-den?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "Is there a water fountain here?",
+      "danish": "Er der en vandfontæne her?",
+      "transliteration": "er DER en VAND-fon-TÆ-ne her?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-29T11:45:45.510441"
+    },
+    {
+      "english": "How much does checked luggage cost?",
+      "danish": "Hvad koster indtjekket bagage?",
+      "transliteration": "HVAD ko-ster IND-tjek-ket ba-gage?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-29T11:45:45.510441"
     }
   ],
-  "last_updated": "2026-11-28T11:35:04.337900"
+  "last_updated": "2026-11-29T11:45:45.510441"
 }
