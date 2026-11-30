@@ -675,7 +675,39 @@
     {
       "category": "Travel & Airport",
       "date": "2026-11-29"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Kindness",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-11-30"
     }
   ],
-  "last_updated": "2026-11-29T11:45:45.524086"
+  "last_updated": "2026-11-30T13:19:23.138006"
 }
