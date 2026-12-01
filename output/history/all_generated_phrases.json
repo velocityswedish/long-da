@@ -25447,7 +25447,399 @@
       "transliteration": "Mit HJER-te SLÅR hur-tigt, ring NU.",
       "category": "Emergency & Health",
       "generated_at": "2026-11-30T13:19:23.114597"
+    },
+    {
+      "english": "I feel really embarrassed right now.",
+      "danish": "Jeg føler mig virkelig flov lige nu.",
+      "transliteration": "Jeg føler MIG virkelig FLOV lige NU",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m kind of jealous of that.",
+      "danish": "Jeg er lidt misundelig på det der.",
+      "transliteration": "JEG er lidt miSUNDelig på det DER",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I feel hopeful for a change.",
+      "danish": "Jeg føler håb for en forandring.",
+      "transliteration": "JEG føler HÅB for en forANdring",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "My heart is pounding, I can’t sit still.",
+      "danish": "Mit hjerte banker, jeg kan ikke sidde stille.",
+      "transliteration": "Mit HJERte BANker, jeg kan ikke SIDde STILle",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m burning with curiosity about it.",
+      "danish": "Jeg brænder for at vide mere om det.",
+      "transliteration": "JEG BRÆnder for at VI de MERE om det",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I feel tender, like I want to hug someone.",
+      "danish": "Jeg føler mig blød indeni, som om jeg vil kramme nogen.",
+      "transliteration": "JEG føler MIG BLØD inDI, som om jeg VI l kramme NOgen",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m sick of waiting, honestly.",
+      "danish": "Jeg er virkelig træt af at vente.",
+      "transliteration": "JEG er VIRkelig TRÆT af at VENte",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Try again, without re-explaining everything.",
+      "danish": "Prøv igen, uden at forklare det hele igen.",
+      "transliteration": "Prøv iGEN, uDEN at forKLARE det HELE iGEN.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Ask yourself, what do I really need?",
+      "danish": "Spørg dig selv, hvad har jeg egentlig brug for?",
+      "transliteration": "SPØR G diG SELV, hvad HAR jeg eGENTLIG brug FOR?",
+      "category": "Wisdom",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Let your body lead, gently.",
+      "danish": "Lad kroppen styre, blidt, før du svarer.",
+      "transliteration": "LAD KROPpen STYRE, BLidt, før du SVARer.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Be clear, then stop talking.",
+      "danish": "Vær tydelig, og stop så med at tale.",
+      "transliteration": "VÆR TYdeLIG, og STOP så med at TAle.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "It’s okay to start small today.",
+      "danish": "Det er helt okay at starte i det små i dag.",
+      "transliteration": "DET er HELT oKAY at STARte i DET små i DAG.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "When in doubt, choose the honest version.",
+      "danish": "Hvis du er i tvivl, så vælg den ærlige version.",
+      "transliteration": "HVIS du er i TviVL, så VÆLG den ÆRliGE verSIon.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Win the moment, not the argument.",
+      "danish": "Vind øjeblikket, ikke diskussionen.",
+      "transliteration": "VIN æJEblikKet, ikKE disKUssioNEN.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "How do I get to the square?",
+      "danish": "Hvordan kommer jeg til torvet?",
+      "transliteration": "HVordan KOMmer JEg tiL TORvet?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Is there a way around this?",
+      "danish": "Er der en omvej herfra?",
+      "transliteration": "ER der en OMvej HERfra?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Can you point out the entrance?",
+      "danish": "Kan du pege på indgangen, tak?",
+      "transliteration": "KAN du PEge på INDgangen, TAK?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "What street is this, exactly?",
+      "danish": "Hvad hedder denne gade?",
+      "transliteration": "HVAD hedder DENne GAde?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Which side is the entrance on?",
+      "danish": "Hvilken side ligger indgangen på?",
+      "transliteration": "HvilKEN SIde LIGger INDgangen på?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Are there any nearby parking spots?",
+      "danish": "Er der gode parkeringsmuligheder i nærheden?",
+      "transliteration": "ER der GOde parkeringsmuligheder i NÆrheden?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Which direction is the old town?",
+      "danish": "Hvilken vej er til den gamle bydel?",
+      "transliteration": "HvilKEN VEJ er tiL den GAMle BYdel?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Hope, I’m here with you",
+      "danish": "Håb, jeg er her med dig",
+      "transliteration": "HÅ-b, jeG ER her meD diG",
+      "category": "Hope",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I let hope grow, one day",
+      "danish": "Jeg lader håbet vokse, en dag ad gangen",
+      "transliteration": "jeG LA-d-er HÅ-bet voK-se, en DAg aD GAN-gen",
+      "category": "Hope",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Even my doubts can’t stop hope",
+      "danish": "Selv mine tvivl kan ikke stoppe håbet",
+      "transliteration": "SElv mi-ne tvivl kAn iK-ke STOP-pe HÅ-bet",
+      "category": "Hope",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m saving a little joy for later",
+      "danish": "Jeg gemmer en lille glæde til senere, til håbet",
+      "transliteration": "jeG GEM-mer en LIH-lə GLÆ-de til SE-ne, til HÅ-bet",
+      "category": "Hope",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Hope feels closer than it did",
+      "danish": "Håbet føles tættere på mig nu",
+      "transliteration": "HÅ-bet FØ-les TÆdtere PÅ miG nu",
+      "category": "Hope",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I trust the next small sign",
+      "danish": "Jeg stoler på det næste lille tegn",
+      "transliteration": "jeG STO-ler PÅ deT NE-ste LI-lə TEGN",
+      "category": "Hope",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m choosing gentleness over fear",
+      "danish": "Jeg vælger mildhed frem for frygt",
+      "transliteration": "jeG VÆl-ger MILd-hed frem FOR FRYGT",
+      "category": "Hope",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I feel my belly rise gently",
+      "danish": "Jeg mærker min mave stige blidt",
+      "transliteration": "Jeg MERKer min MAVE stige BLIDT",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I relax my hands, right here",
+      "danish": "Jeg lader mine hænder slappe af her",
+      "transliteration": "Jeg laDER miNE HÆnder SLAPpe af HER",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I look at one thing, slowly",
+      "danish": "Jeg kigger på én ting meget langsomt",
+      "transliteration": "Jeg KIGger på EN ting MEGET LANGsomt",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I soften my eyes behind the gaze",
+      "danish": "Jeg blødgør mine øjne bag blikket",
+      "transliteration": "Jeg BLODgør miNE ØJne BAG BLIKket",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I notice my tongue resting",
+      "danish": "Jeg lægger mærke til, hvor min tunge hviler",
+      "transliteration": "Jeg LÆgger MÆrke til HVO r min TUNGe HVILER",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I feel my breath leave the body",
+      "danish": "Jeg mærker, hvordan åndedrættet går ud",
+      "transliteration": "Jeg MÆrker, hvorDAN ånDEdrætTEt GAR UD",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I release any tightness in my chest",
+      "danish": "Jeg slipper spændingen i mit bryst",
+      "transliteration": "Jeg SLIPper SPÆnningen i MIT BRYST",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "To move this forward, quick question.",
+      "danish": "For at komme videre, et hurtigt spørgsmål.",
+      "transliteration": "for at KOMME videre, et HURTIGT spørgsmål",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m asking so we don’t miss anything.",
+      "danish": "Jeg spørger, så vi ikke overser noget.",
+      "transliteration": "jeg SPØRGER, så vi ikke OVER-SER noget",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I need this for tonight’s schedule.",
+      "danish": "Jeg har brug for det til i aften.",
+      "transliteration": "jeg HAR brug for det til I AFten",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m checking because it affects the timeline.",
+      "danish": "Jeg tjekker, fordi det påvirker tidsplanen.",
+      "transliteration": "jeg TJEKKER, for-di det på-VIR-ker TIDS-planen",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m calling for a clear next step.",
+      "danish": "Jeg ringer for at få et tydeligt næste skridt.",
+      "transliteration": "jeg RINGER for at få et TYdeLIGT NÆSTE skridt",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Just to confirm, is this the right process?",
+      "danish": "Bare for at bekræfte, er det den rigtige proces?",
+      "transliteration": "BARE for at be-KRÆF-te, er det den rigTIGE proCES",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I’m doing this to support your decision.",
+      "danish": "Jeg gør det, så du kan træffe en bedre beslutning.",
+      "transliteration": "jeg GØR det, så du kan TRÆFfe en BEDRE beSLUTning",
+      "category": "Purpose",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Hi, what do you have fresh today?",
+      "danish": "Hej, hvad har I frisk i dag?",
+      "transliteration": "Hej, hva HAR I FRISK i dag?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I want a simple sandwich, please.",
+      "danish": "Jeg vil gerne have en enkel sandwich, tak.",
+      "transliteration": "Jeg vil gerNE have en enKEL sandWICH, tak.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Can I get it without nuts?",
+      "danish": "Kan jeg få den uden nødder?",
+      "transliteration": "Kan jeg få den UDEn NØDder?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Could I try a sample of bread?",
+      "danish": "Må jeg smage på lidt brød?",
+      "transliteration": "Må jeg SMAGE på lidt BRØD?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "My oat milk comes with extra foam?",
+      "danish": "Kan jeg få havremælk med ekstra skum?",
+      "transliteration": "Kan jeg få HAVreMÆLK med EKstra SKUM?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "Where can I find the Wi-Fi?",
+      "danish": "Hvor finder jeg Wi-Fi?",
+      "transliteration": "Hvor FINder jeg Wi-FI?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "This mocha sounds perfect for me.",
+      "danish": "Den her mocha lyder perfekt til mig.",
+      "transliteration": "Den her MOcha lyder perFEKT til mig.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I did it, step by step",
+      "danish": "Jeg gjorde det, skridt for skridt",
+      "transliteration": "Jeg gjorde det, SKRIDT for skridt",
+      "category": "Success",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I followed through, even stressed",
+      "danish": "Jeg fulgte op, selvom jeg var stresset",
+      "transliteration": "Jeg FULGTE op, SELVOM jeg var STRESset",
+      "category": "Success",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "My effort turned into real results",
+      "danish": "Min indsats blev til rigtige resultater",
+      "transliteration": "Min INDSATS blev til RIGTige resulTATER",
+      "category": "Success",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I made the call, and it worked",
+      "danish": "Jeg tog beslutningen, og det virkede",
+      "transliteration": "Jeg tog beslutnINgen, og det VIRkede",
+      "category": "Success",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I stayed focused, and finished strong",
+      "danish": "Jeg holdt fokus, og afsluttede stærkt",
+      "transliteration": "Jeg HOLDt foKUS, og afSLUTtede STRÆKT",
+      "category": "Success",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I handled it, no overthinking",
+      "danish": "Jeg klarede det, uden at overanalysere",
+      "transliteration": "Jeg KLArede det, uden at overanALysere",
+      "category": "Success",
+      "generated_at": "2026-12-01T21:16:54.359430"
+    },
+    {
+      "english": "I asked for help, and it helped",
+      "danish": "Jeg bad om hjælp, og det hjalp",
+      "transliteration": "Jeg BAD om HJÆLP, og det HJALP",
+      "category": "Success",
+      "generated_at": "2026-12-01T21:16:54.359430"
     }
   ],
-  "last_updated": "2026-11-30T13:19:23.114597"
+  "last_updated": "2026-12-01T21:16:54.359430"
 }
