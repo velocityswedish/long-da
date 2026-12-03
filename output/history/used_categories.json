@@ -739,7 +739,39 @@
     {
       "category": "Success",
       "date": "2026-12-01"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Daily Routine",
+      "date": "2026-12-03"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-03"
     }
   ],
-  "last_updated": "2026-12-01T21:16:54.376828"
+  "last_updated": "2026-12-03T01:57:27.787312"
 }
