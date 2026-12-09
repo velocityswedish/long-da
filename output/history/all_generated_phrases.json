@@ -28191,7 +28191,399 @@
       "transliteration": "Har I en VE-ge-ta-risk SANdwich I dag?",
       "category": "Coffee Shop & Bakery",
       "generated_at": "2026-12-08T14:11:07.244408"
+    },
+    {
+      "english": "You can learn without being perfect.",
+      "danish": "Du kan lære uden at være perfekt.",
+      "transliteration": "Du kaN lære uDEN at være PER-fekt.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Listen first, then decide your words.",
+      "danish": "Lyt først, så vælger du ordene.",
+      "transliteration": "Lyt først, sa væl-ger du OR-dene.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Trust your effort, not your speed.",
+      "danish": "Tro på din indsats, ikke din fart.",
+      "transliteration": "Tro pa din INDSATS, ikke din fart.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Make space for kindness today.",
+      "danish": "Giv plads til venlighed i dag.",
+      "transliteration": "GIv PLADS til VEN-lig-hed i DAG.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "If you stumble, smile and continue.",
+      "danish": "Hvis du snubler, så smil og fortsæt.",
+      "transliteration": "Hvis du SNUb-ler, sa SMIL og fort-SÆT.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "A small correction is still progress.",
+      "danish": "En lille rettelse er stadig fremskridt.",
+      "transliteration": "En LIL-le RET-tel-se er STIL-dig FREMSKRIidt.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Wisdom is being honest about confusion.",
+      "danish": "Visdom er at sige, at du er forvirret.",
+      "transliteration": "VI-sdom er at SI, at du er for-VIR-ret.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I’m angry, but I’m trying to breathe.",
+      "danish": "Jeg er vred, men jeg prøver at trække vejret.",
+      "transliteration": "Jeg ER VRED, men JEG PRØver at TRÆkke VEJret",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "That silence made me uneasy.",
+      "danish": "Den stilhed gjorde mig utilpas.",
+      "transliteration": "Den STILhed GJORde mig utilPAS",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I feel stretched thin today.",
+      "danish": "Jeg føler mig flosset i dag.",
+      "transliteration": "Jeg FØLER mig FLOset i DAG",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I can’t stop feeling grateful.",
+      "danish": "Jeg kan ikke lade være med at føle taknemmelighed.",
+      "transliteration": "Jeg kan IKKE LAde VÆre med at FØle TAKnemmeLIGHed",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I’m a little nervous for no reason.",
+      "danish": "Jeg er lidt nervøs uden grund.",
+      "transliteration": "Jeg ER lidt NERvøs uden GRUND",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I feel shy saying it out loud.",
+      "danish": "Jeg bliver genert, når jeg siger det højt.",
+      "transliteration": "Jeg BLIVER GEnerT, når JEG siger det HØJT",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I’m proud of how I handled it.",
+      "danish": "Jeg er stolt af, hvordan jeg håndterede det.",
+      "transliteration": "Jeg ER STOLT af, HVilken måde JEG HÅNterede det",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Can I dispute a card charge?",
+      "danish": "Kan jeg anmode om en indsigelse mod en kortbetaling?",
+      "transliteration": "Kan jeg anmODE om en INDSIGELSe mod en KORTbetALing?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "How do I contact card support?",
+      "danish": "Hvordan kontakter jeg kortsupporten?",
+      "transliteration": "HvoRdan KONtak ter jeg KORTsup PORTen?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Do you offer a student account?",
+      "danish": "Har I en studiekonto?",
+      "transliteration": "Har I en STUdieKONto?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "What’s my IBAN, please?",
+      "danish": "Hvad er min IBAN, tak?",
+      "transliteration": "Hvad er miN iBA N, tak?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Can you send me proof of balance?",
+      "danish": "Kan I sende mig en kontoudskrift eller saldo bevis?",
+      "transliteration": "Kan I SEn de mig en KONto udSKRIFT eller SALdo beVIS?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Is my card payment covered by insurance?",
+      "danish": "Er køb med kort dækket af en forsikring?",
+      "transliteration": "Er KØb med kort DÆkket af en forSIKRing?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Why does my transfer still say pending?",
+      "danish": "Hvorfor står min overførsel stadig som afventer?",
+      "transliteration": "Hvorfor STÅr miN oVERførsel stadig som aFVENter?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Sounds good, I’m in.",
+      "danish": "Det lyder godt, jeg er med.",
+      "transliteration": "Det lyder GODT, jeG er med.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "No way, that’s crazy.",
+      "danish": "Nej, det er helt vildt.",
+      "transliteration": "Nej, det er HELT VILDT.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Alright, I get it.",
+      "danish": "Okay, jeg fatter det.",
+      "transliteration": "OO-kay, jeg FAT-ter det.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "That’s not happening, seriously.",
+      "danish": "Det sker ikke, vel.",
+      "transliteration": "Det SKER ikke, VEL.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "You’re too much today.",
+      "danish": "Du er alt for meget i dag.",
+      "transliteration": "Du er ALT for MEGET i DAG.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I’m broke, don’t ask.",
+      "danish": "Jeg er flad, lad være.",
+      "transliteration": "Jeg er FLA-d, lad VÆ-RE.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I’ll be there in ten.",
+      "danish": "Jeg er der om ti minutter.",
+      "transliteration": "Jeg er der om TI MINU-TTER.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I need a prescription for antibiotics",
+      "danish": "Jeg har brug for recept på antibiotika,",
+      "transliteration": "jeg har BRUG for re-cept pa an-ti-BIO-ti-ka",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Can you check my dosage instructions?",
+      "danish": "Kan du dobbelttjekke min dosering, tak?",
+      "transliteration": "kan du DUB-bel-tjek-ke min DO-se-ring, tak",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Is there a substitute for this?",
+      "danish": "Findes der en erstatning for det her?",
+      "transliteration": "FIN-des der en ER-sta tning for det heR",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Do I need a blood test?",
+      "danish": "Skal jeg have en blodprøve først,",
+      "transliteration": "skal jeg HA-ve en BLOD-prø-ve FØRST",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I want to discuss my symptoms",
+      "danish": "Jeg vil gerne tale om mine symptomer,",
+      "transliteration": "jeG vil GERN-e ta-le OM mi-ne SYMPTOM-er",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "My pharmacy doesn’t have it in stock",
+      "danish": "Apoteket har det ikke på lager lige nu,",
+      "transliteration": "a-PO-tek-et HAR det ikke pa LA-ger LI-ge NU",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "Can you order it for me?",
+      "danish": "Kan I bestille det hjem til mig,",
+      "transliteration": "kan I be-STIL-le det HJEM til MIG",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I can do this, even imperfectly.",
+      "danish": "Jeg kan godt klare det, også selv om det er uperfekt.",
+      "transliteration": "Jeg kan godt KLARE det, også selv om det er UPerfekt.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I deserve good things, today.",
+      "danish": "Jeg fortjener gode ting i dag.",
+      "transliteration": "Jeg forTJENER GOde ting i dag.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I trust my timing, not panic.",
+      "danish": "Jeg stoler på min timing, ikke panik.",
+      "transliteration": "Jeg STOLER på min TIMing, ikke PA nik.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "My limits are information, not failure.",
+      "danish": "Mine grænser er information, ikke fiasko.",
+      "transliteration": "Mine GRÆnser er IN forMATION, ikke FIA sko.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I can ask again if needed.",
+      "danish": "Jeg kan godt spørge igen, hvis det er nødvendigt.",
+      "transliteration": "Jeg kan godt SPØrge Igen, hvis det er NØdvendigt.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I keep going, one small step.",
+      "danish": "Jeg fortsætter, ét lille skridt ad gangen.",
+      "transliteration": "Jeg FORtsætter, ét LIL le SKRIDT ad gangen.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I won’t shrink when I feel seen.",
+      "danish": "Jeg skrumper ikke ind, når jeg bliver set.",
+      "transliteration": "Jeg SKRUM per ikke IND, når jeg bli ver set.",
+      "category": "Confidence",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I silence notifications before work",
+      "danish": "Jeg slår notifikationerne fra før arbejde.",
+      "transliteration": "jeg slår NOtiFIKationerne fra før ARBEjde.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I make my bed, slowly and tidy",
+      "danish": "Jeg redder sengen stille og roligt.",
+      "transliteration": "jeg REDder SENGen stil le og RO ligt.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I wash my dishes right after breakfast",
+      "danish": "Jeg vasker op lige efter morgenmad.",
+      "transliteration": "jeg VASker OP liGE ef ter MOR genmad.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I take out the trash before leaving",
+      "danish": "Jeg tager affaldet ud, inden jeg går.",
+      "transliteration": "jeg TAger AFfaldet UD, INden jeg GÅr.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I refill my water bottle in the sink",
+      "danish": "Jeg fylder min vandflaske i køkkenvasken.",
+      "transliteration": "jeg FYlder min VANdFLASke i KØKkenvasken.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I stand up and get moving",
+      "danish": "Jeg rejser mig og får blodet i gang.",
+      "transliteration": "jeg REjser mig og FÅr BLOdet i GANG.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I check the kettle, then boil water",
+      "danish": "Jeg tjekker kedlen, og så koger jeg vand.",
+      "transliteration": "jeg TJEkker KEDlen, og så KOger jeg VAND.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I swap recipes with my neighbor.",
+      "danish": "Jeg bytter opskrifter med min nabo.",
+      "transliteration": "Jeg B Y T T E R opSKRIFter med min NA BO.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I fix old furniture on weekends.",
+      "danish": "Jeg reparerer gammelt møbel på weekenderne.",
+      "transliteration": "Jeg re pa reRER GAMmelt MØ BEl på WEEkENDer ne.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I try street photography downtown.",
+      "danish": "Jeg prøver gadefotografi i centrum.",
+      "transliteration": "Jeg PRØ ver GA de fo TO gra fi i CENtrum.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I cook breakfast for friends sometimes.",
+      "danish": "Jeg laver morgenmad til venner af og til.",
+      "transliteration": "Jeg LA ver MOR gen MAD til VE NER a V og til.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I play chess online after dinner.",
+      "danish": "Jeg spiller skak online efter aftensmad.",
+      "transliteration": "Jeg SPI ler SKAK on LAIN efter AFtens MAD.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I go swimming at the local pool.",
+      "danish": "Jeg tager en tur i svømmehallen.",
+      "transliteration": "Jeg TA ger en tur i SWØmme HALlen.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T16:19:04.401730"
+    },
+    {
+      "english": "I practice spoken Danish with strangers.",
+      "danish": "Jeg træner talt dansk med fremmede.",
+      "transliteration": "Jeg TRÆ ner TAlt DANSK med FREMME de.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-09T16:19:04.401730"
     }
   ],
-  "last_updated": "2026-12-08T14:11:07.244408"
+  "last_updated": "2026-12-09T16:19:04.401730"
 }
