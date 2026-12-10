@@ -963,7 +963,39 @@
     {
       "category": "Hobbies & Free Time",
       "date": "2026-12-09"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-10"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-10"
     }
   ],
-  "last_updated": "2026-12-09T16:19:04.422140"
+  "last_updated": "2026-12-10T18:04:55.175801"
 }
