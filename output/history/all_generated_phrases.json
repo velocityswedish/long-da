@@ -29367,7 +29367,399 @@
       "transliteration": "min tu DU lis-te kan VENte et ØJeblik",
       "category": "Happiness",
       "generated_at": "2026-12-11T19:16:58.046333"
+    },
+    {
+      "english": "I want to eat here, please.",
+      "danish": "Jeg vil gerne spise her, tak.",
+      "transliteration": "jæɡ vil GERNE SPISE HER, TAK",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Can I get a table near the window?",
+      "danish": "Kan jeg få et bord ved vinduet?",
+      "transliteration": "kan jæɡ få et BORD ved VINduet",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "We have a reservation under my name.",
+      "danish": "Vi har en reservation i mit navn.",
+      "transliteration": "vi har en RESerVATION i mit NAVN",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "What do you recommend for first-timers?",
+      "danish": "Hvad anbefaler du til førstegangsbesøgende?",
+      "transliteration": "hvAD anBefaLER du til FØrsteGangsBESØGende",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Could we start with drinks, please?",
+      "danish": "Kan vi starte med drinks, tak?",
+      "transliteration": "kan vi STARte med drinks, tak",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Do you have sparkling water?",
+      "danish": "Har I mousserende vand?",
+      "transliteration": "har I MOUSErende VANDE",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Can I try the house lemonade?",
+      "danish": "Kan jeg smage jeres hjemmelavede limonade?",
+      "transliteration": "kan jæɡ SMAge jeRes HJEMmeLAVede liMONade",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "This is my new number in Denmark.",
+      "danish": "Dette er mit nye nummer i Danmark.",
+      "transliteration": "DEt TE er mit nye NUmmER i DANmark",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I can call in ten minutes.",
+      "danish": "Jeg kan ringe om ti minutter.",
+      "transliteration": "JEg kan RINge OM ti MINUter",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Could we set a time today?",
+      "danish": "Kan vi aftale et tidspunkt i dag?",
+      "transliteration": "kan vi AFtale et TIDspunkt i DAG",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Are you free for a quick call?",
+      "danish": "Er du ledig til en hurtig samtale?",
+      "transliteration": "er DU LEdiG til en HURtig SAMtale",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Please call me when you're done.",
+      "danish": "Ring til mig, når du er færdig.",
+      "transliteration": "RING til mig, NÅR du er FÆrdig",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Did my message go through okay?",
+      "danish": "Gik min besked igennem, kan du se den?",
+      "transliteration": "GIK min BESked IGennem, kan du se DEN",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Thanks, I got your call details.",
+      "danish": "Tak, jeg fik dine opkaldsoplysninger.",
+      "transliteration": "TAK, jeg FIK diNe OPkaldsOPlysninger",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I’ll scan for my platform change.",
+      "danish": "Jeg tjekker om perronen skifter,",
+      "transliteration": "Jeg tjekker om PER-ronen SKIFter,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Is there step-free access here?",
+      "danish": "Er der adgang uden trapper her,",
+      "transliteration": "Er der ADgang Uden TRAPper her,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I always listen for the next call.",
+      "danish": "Jeg lytter altid efter det næste kald,",
+      "transliteration": "Jeg LYTter altid efter det NÆSTE KALD,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Can I pay with contactless?",
+      "danish": "Kan jeg betale med kontaktløs,",
+      "transliteration": "Kan jeg BETale med KONTAKT-løs,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I’m traveling with a small suitcase.",
+      "danish": "Jeg rejser med en lille kuffert,",
+      "transliteration": "Jeg REJser med en LILle KUffert,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Do I need to show my ticket?",
+      "danish": "Skal jeg vise min billet,",
+      "transliteration": "Skal jeg VISE min BILlet,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I’ll move to the doors when needed.",
+      "danish": "Jeg flytter mig hen til dørene, når det passer,",
+      "transliteration": "Jeg FLYtter mig HEN til DO-re-ne, når det PASser,",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Where is the baggage drop-off?",
+      "danish": "Hvor er bagageafleveringen?",
+      "transliteration": "VOR er ba-ga-ge-af-le-ver-ING-en?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Do you have a passport scanner?",
+      "danish": "Har I en pas scanner her?",
+      "transliteration": "HAR i en pas SCAN-ner her?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I need help with my e-gate.",
+      "danish": "Jeg har brug for hjælp til mit e-gate.",
+      "transliteration": "JEG har BRUG for HJÆLP til MIT e-gate.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Can I bring this liquid through?",
+      "danish": "Må jeg tage denne væske med gennem sikkerheden?",
+      "transliteration": "MÅ jeg TA ge den-ne VÆS-ke med GEN-nem SI-kker-he-den?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Is there a pharmacy inside the airport?",
+      "danish": "Er der et apotek inde i lufthavnen?",
+      "transliteration": "ER der et A-po-tek IN-de i LUFT-hav-nen?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Where can I buy duty free?",
+      "danish": "Hvor kan jeg købe taxfree her?",
+      "transliteration": "VOR kan jeg KØ-bе TAX-free her?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Do I need to pay for Wi-Fi?",
+      "danish": "Skal jeg betale for Wi-Fi?",
+      "transliteration": "SKAL jeg BE-ta-le for WI-FI?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I breathe, and I let go",
+      "danish": "Jeg trækker vejret, og så slipper jeg",
+      "transliteration": "jeG TRÆK-ker VEJR-et, og så SLIP-per jeg",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Calm is my default setting",
+      "danish": "Ro er min standard, ikke noget ekstra",
+      "transliteration": "RO er min STAN-dard, ik-ke NO-get EKS-tra",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I soften my face, not just my body",
+      "danish": "Jeg blødgør mit ansigt, ikke kun min krop",
+      "transliteration": "jeG BLØD-gør mit AN-sigt, ik-ke KUN min KROP",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I pause before I speak",
+      "danish": "Jeg pauser, før jeg siger noget",
+      "transliteration": "jeG PAU-ser, før jeG SIG-er NO-get",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Right now, I choose ease",
+      "danish": "Lige nu vælger jeg lethed",
+      "transliteration": "LI-ge nu VÆL-ger jeG LET-hed",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I listen to silence between thoughts",
+      "danish": "Jeg lytter til stilheden mellem tankerne",
+      "transliteration": "jeG LYT-ter til STI-lhed MEL-lem TAN-kER-ne",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "My mind can wander without taking over",
+      "danish": "Mit sind må godt vandre, uden at styre mig",
+      "transliteration": "mit SIND må GODT VAN-dre, uDEN at STY-re mig",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "That wind sounds stronger today.",
+      "danish": "Den vind lyder stærkere i dag.",
+      "transliteration": "DEN vind LYder STÆRKere i DAG",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Looks like snow on the way.",
+      "danish": "Det ligner, der kommer sne snart.",
+      "transliteration": "DET LIGner, der KOMmer SNE SNART",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "My hands feel cold all of a sudden.",
+      "danish": "Mine hænder føles pludselig kolde.",
+      "transliteration": "MIne HÆnDer FØles PLUDseLig KOLde",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Do you hear all that buzzing rain?",
+      "danish": "Hører du, hvor summende regnen lyder?",
+      "transliteration": "HØRER du, HVO R SUMMende REGnen LYder",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "We should grab coffee before it storms.",
+      "danish": "Vi burde tage en kaffe, før det tordner.",
+      "transliteration": "vi BURde TA en KAFfe, før det TORDner",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "The air smells like wet leaves.",
+      "danish": "Luften lugter af våde blade.",
+      "transliteration": "LUften LUGter af VÅde BLAde",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Feels like a calm day, finally.",
+      "danish": "Det føles som en rolig dag, endelig.",
+      "transliteration": "det FØles som en ROlig DAG, ENdeLig",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I totally agree with your point.",
+      "danish": "Jeg er helt enig i din pointe.",
+      "transliteration": "JeG ER HELT ENIG i din poINTE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I hear you, but I disagree.",
+      "danish": "Jeg hører dig, men jeg er uenig.",
+      "transliteration": "JeG HØRER dig, men JeG ER UENIG.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "That’s a good thought, though.",
+      "danish": "Det er en god tanke, men.",
+      "transliteration": "DET er en GOD TANKE, men.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Let me think, I’m leaning no.",
+      "danish": "Lad mig tænke, jeg hælder mest til nej.",
+      "transliteration": "laD mig TÆNKE, JEg HÆLDer mest til NEJ.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I like your reasoning, genuinely.",
+      "danish": "Jeg kan godt lide din begrundelse, virkelig.",
+      "transliteration": "JeG kan GODT LIDE din BEGRUNDELSE, reALIG.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "We see it differently, that’s fine.",
+      "danish": "Vi ser det forskelligt, det er helt okay.",
+      "transliteration": "VI ser deT forSKELligt, det er HElt oKAY.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I agree, and it feels practical.",
+      "danish": "Jeg er enig, og det føles praktisk.",
+      "transliteration": "JeG ER ENIG, OG det føLES prAKtisk.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Take it one beat at a time.",
+      "danish": "Tag det i ét tempo ad gangen.",
+      "transliteration": "TAK det i ét TEMpo AD ganGANG.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Let’s not rush, we’ll be fine.",
+      "danish": "Lad os ikke stresse, vi klarer den.",
+      "transliteration": "LAD os ikke STRESse, VI klaRer den.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "It’s okay to wait for clarity.",
+      "danish": "Det er helt i orden at vente på klarhed.",
+      "transliteration": "DET er HELT i orDEN at VENte på KLAHred.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Give your brain a few seconds.",
+      "danish": "Giv din hjerne et par sekunder.",
+      "transliteration": "GIV din HJERne et par SEKunDer.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "I’ll circle back after things settle.",
+      "danish": "Jeg vender tilbage, når tingene falder på plads.",
+      "transliteration": "JEG VENder tilBAGE, NÅR TINgene falD er på PLADS.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Slow down, I’m listening carefully.",
+      "danish": "Sæt farten ned, jeg lytter grundigt.",
+      "transliteration": "SÆT FARten NED, JEG LYTter GRUNdigt.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T17:57:50.721607"
+    },
+    {
+      "english": "Don’t worry, the timing will work.",
+      "danish": "Bare rolig, timingen falder nok på plads.",
+      "transliteration": "BAre ROlig, TImingen falder NOK på PLADS.",
+      "category": "Patience",
+      "generated_at": "2026-12-12T17:57:50.721607"
     }
   ],
-  "last_updated": "2026-12-11T19:16:58.046333"
+  "last_updated": "2026-12-12T17:57:50.721607"
 }
