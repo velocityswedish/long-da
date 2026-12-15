@@ -30543,7 +30543,399 @@
       "transliteration": "Jeg tog det NÆste SKRIDT, baRE.",
       "category": "Success",
       "generated_at": "2026-12-14T18:56:23.935886"
+    },
+    {
+      "english": "Is there a stair-free route nearby?",
+      "danish": "Er der en handicapvenlig rute i nærheden?",
+      "transliteration": "Er der en HANDICAPVENLIG RUTE i NÆRHEDEN?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "How do I get to the ferry?",
+      "danish": "Hvordan kommer jeg til færgen?",
+      "transliteration": "HURdan KOMmer jeg til FÆRGEN?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "What time does the tram stop here?",
+      "danish": "Hvornår stopper sporvognen her?",
+      "transliteration": "HvorNÅR STOPper SPOrvognen HER?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Where is the nearest public toilet?",
+      "danish": "Hvor ligger det nærmeste offentlige toilet?",
+      "transliteration": "Hvor LIGger det NÆRmeste OFFENTLIGE TOILET?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Can you direct me to the exit?",
+      "danish": "Kan du vise mig vej til udgangen?",
+      "transliteration": "Kan du VISE mig VEJ til UDGANGen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Which lane should I use to cross?",
+      "danish": "Hvilken side bruger man ved fodgængerovergangen?",
+      "transliteration": "Hvilken SIDE BRUGer man ved FODGÆNGERovergangen?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Is it safe to walk this way at night?",
+      "danish": "Er det trygt at gå her om natten?",
+      "transliteration": "Er det TRYGt at GÅ her om NATten?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Do you have decaf espresso?",
+      "danish": "Har I koffeinfri espresso?",
+      "transliteration": "HAR I KOFFEINFri ESPRESSO?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "What’s your most popular pastry right now?",
+      "danish": "Hvad er jeres mest populære kage lige nu?",
+      "transliteration": "HVAD ER JERES MEST POPULÆRE KAGE LIge NU?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Can I get a latte with less foam?",
+      "danish": "Kan jeg få en latte med mindre skum?",
+      "transliteration": "KAN JEG FÅ EN LATte MED MINdre SKUM?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Is the chai latte spicy today?",
+      "danish": "Er jeres chai latte krydret i dag?",
+      "transliteration": "ER JERES chai LATte KRYDret I DAG?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Do you bake today’s bread in-house?",
+      "danish": "Bager I dagens brød selv her?",
+      "transliteration": "BAGer I DAgens BRØD SELV HER?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Could I get a small hot chocolate?",
+      "danish": "Kan jeg få en lille varm chokolade?",
+      "transliteration": "KAN JEG FÅ EN LILLE VARM CHOKOLADE?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Is there a dessert that’s not too sweet?",
+      "danish": "Har I en dessert, der ikke er for sød?",
+      "transliteration": "HAR I EN desSERT, DER IKKE ER FOR SØD?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Know when to stop, before it spirals.",
+      "danish": "Vid hvornår du skal stoppe, før det spiralerer.",
+      "transliteration": "Vid hvORNÅR du skal STOPpe, før det spiRÅlerer.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Some problems need rest, not solutions.",
+      "danish": "Nogle problemer behøver hvile, ikke løsninger.",
+      "transliteration": "NOGLE PROblemer behøver VIle, ikke LØsninger.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Protect your attention like it matters.",
+      "danish": "Beskyt din opmærksomhed, som den betyder noget.",
+      "transliteration": "BESKYT din opMÆRkSOmhed, som den BEtYder NOget.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Be kind to yourself in the pause.",
+      "danish": "Vær blid mod dig selv i pausen.",
+      "transliteration": "VÆR blid mod dig SELV i PÅusen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Choose the next small helpful step.",
+      "danish": "Vælg det næste lille, hjælpsomme skridt.",
+      "transliteration": "VÆLG det NÆste lilLE, HJÆlpSOMme SKRIDt.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Do it for tomorrow, not for pride.",
+      "danish": "Gør det for i morgen, ikke for stolthed.",
+      "transliteration": "GØR det for i MÅRgen, ikke for STOlTHED.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "You can repair things, even late.",
+      "danish": "Du kan rette op på tingene, selv sent.",
+      "transliteration": "DU kan RETte op på TINgene, selv SENT.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I need urgent help, please.",
+      "danish": "Jeg har brug for akut hjælp, tak.",
+      "transliteration": "jeg HÅR brug FOR A-kut HJÆLP, tak",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Can you tell my options today?",
+      "danish": "Hvad er mine muligheder i dag?",
+      "transliteration": "HVAD er miNE MULIGHEDer i dag",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I think I have the flu.",
+      "danish": "Jeg tror, jeg har influenza.",
+      "transliteration": "jeg TROR, jeg HAR in-flu-enZA",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Do I need to fast before tests?",
+      "danish": "Skal jeg faste, før jeg får prøver?",
+      "transliteration": "SKAL jeg FASTE, før jeg får PRØ-ver",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I missed doses, what now?",
+      "danish": "Jeg er kommet til at springe doser over.",
+      "transliteration": "jeg er KOMmet til at SPRINge DO-ser oVER",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Can a doctor call me back?",
+      "danish": "Kan en læge ringe tilbage til mig?",
+      "transliteration": "KAN en LÆ-ge RINge til-baGE til miG",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I need to ask about pain relief.",
+      "danish": "Jeg vil gerne spørge om smertelindring.",
+      "transliteration": "jeg vil GERne SPØrge om SMERteLINDring",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I feel uneasy about how it ended.",
+      "danish": "Jeg føler mig utilpas ved den måde, det sluttede på.",
+      "transliteration": "JeG FøLer mig unTilpas veD den måDe, det SluTteDe på.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I’m scared, but I’m showing up.",
+      "danish": "Jeg er bange, men jeg møder op alligevel.",
+      "transliteration": "JeG er BAŋe, men jeG mødER op alLIGEvel.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "That compliment warmed me up inside.",
+      "danish": "Det kompliment gjorde mig varm indeni.",
+      "transliteration": "Det komPLiMent gjorDe mig varm inDenI.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I feel irritated by constant notifications.",
+      "danish": "Jeg bliver irriteret af alle de notifikationer.",
+      "transliteration": "JeG blivER iRiTeRet af alLe de noTIfikaTioNer.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I’m proud, but also a bit humble.",
+      "danish": "Jeg er stolt, men også lidt ydmyg.",
+      "transliteration": "JeG er STolt, men ogSå lidt Ydmyg.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Right now, I feel strangely optimistic.",
+      "danish": "Lige nu føler jeg mig mærkeligt optimistisk.",
+      "transliteration": "LiGe nu føLER jeG mig MærKeligT opTiMIStisk.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I feel my confidence returning slowly.",
+      "danish": "Jeg kan mærke, min selvtillid vender tilbage stille og roligt.",
+      "transliteration": "JeG kan MÆrKe, min SELvTILlid venDer tilBAge stilLe og ROligt.",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "How do I pause my card?",
+      "danish": "Hvordan kan jeg sætte mit kort på pause?",
+      "transliteration": "HVOdan kaN jeg SÆtte mit KORT på PAUSE?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Can I change my card limit?",
+      "danish": "Kan jeg ændre min kortgrænse?",
+      "transliteration": "kan jeg ÆNDre min KORTGRÆnse?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "What is my overdraft limit?",
+      "danish": "Hvad er min overtræksgrænse?",
+      "transliteration": "hvaD eR miN overTRÆKSgrænse?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Why was my transfer rejected?",
+      "danish": "Hvorfor blev min overførsel afvist?",
+      "transliteration": "HVorfor blev miN oVerførsel aFvist?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I need to close my account.",
+      "danish": "Jeg vil gerne lukke min konto.",
+      "transliteration": "jeG vil GERne LUke min KONto.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "How can I get a new debit card PIN?",
+      "danish": "Hvordan får jeg en ny PIN til mit betalingskort?",
+      "transliteration": "HVOdan FÅR jeg en NY PIN til mit BETA-lingSKORT?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Is my money insured in Denmark?",
+      "danish": "Er mine penge dækket af en garantiordning?",
+      "transliteration": "eR miNe PENge DÆKket af en garANtiORdninG?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I can’t believe you said that.",
+      "danish": "Jeg kan ikke tro, du sagde det der.",
+      "transliteration": "Jeg kan IKKE tro, du SAGE-de det DER.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "That’s my kind of energy.",
+      "danish": "Det der er lige min vibe.",
+      "transliteration": "DET der er LIGE min VIBE.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Let’s do this for real.",
+      "danish": "Lad os gøre det her for alvor.",
+      "transliteration": "LAD os GØ-re det HER for ALVOR.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I’m running this by you.",
+      "danish": "Jeg siger det lige til dig.",
+      "transliteration": "JEG SI-ger det LIGE til DIG.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Talk to me, I’m listening.",
+      "danish": "Sig det, jeg er her.",
+      "transliteration": "SIG det, jeg ER her.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "That’s not my problem.",
+      "danish": "Det er ikke mit problem.",
+      "transliteration": "DET er IK-ke mit PRO-blem.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "Hold up, wait a sec.",
+      "danish": "Vent lige lidt, stop så.",
+      "transliteration": "VENT li-dt, STOP så.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I do yoga stretches at home.",
+      "danish": "Jeg laver yogastræk herhjemme.",
+      "transliteration": "Jeg laVer yogaStræk herHjemme",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I sketch quick city details on weekends.",
+      "danish": "Jeg skitserer hurtige bydetaljer i weekenden.",
+      "transliteration": "Jeg SKitseRer HURtige BYdeTaljer i WEEKenden",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I try a new recipe from a cookbook.",
+      "danish": "Jeg prøver en ny opskrift fra en kogebog.",
+      "transliteration": "Jeg PROver en NY OPskrift FRA en KOgebog",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I go to the farmers market early.",
+      "danish": "Jeg tager tidligt til landmandsmarkedet.",
+      "transliteration": "Jeg TAKer TIDLIGT til LAnDmandsmarKEdet",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I plant herbs on my windowsill.",
+      "danish": "Jeg planter krydderurter i vindueskarmen.",
+      "transliteration": "Jeg PLANter KRYdderURter i VINdeUeskarMen",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I clean my bike and tune it up.",
+      "danish": "Jeg gør cyklen ren og justerer den.",
+      "transliteration": "Jeg gør CYklen REN og JUSterer den",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I play drums along to my favorite songs.",
+      "danish": "Jeg slår trommer med til mine yndlingssange.",
+      "transliteration": "Jeg SLÅR tromMer meD til miNe YNlingsSanGe",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T22:54:34.823355"
     }
   ],
-  "last_updated": "2026-12-14T18:56:23.935886"
+  "last_updated": "2026-12-15T22:54:34.823355"
 }
