@@ -30935,7 +30935,399 @@
       "transliteration": "Jeg SLÅR tromMer meD til miNe YNlingsSanGe",
       "category": "Hobbies & Free Time",
       "generated_at": "2026-12-15T22:54:34.823355"
+    },
+    {
+      "english": "I wipe down the kitchen counters.",
+      "danish": "Jeg tørrer køkkenbordet af.",
+      "transliteration": "Jej tøRRER KYkkenbordet aF.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I put my mug in the dishwasher.",
+      "danish": "Jeg sætter min kop i opvaskemaskinen.",
+      "transliteration": "Jej SÆtter min KOP i OPvaskemaski nen.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I grab my keys, then my bag.",
+      "danish": "Jeg tager nøglerne, og så min taske.",
+      "transliteration": "Jej TAger NØGLerne, og SÅ min TASke.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I make a quick breakfast bowl.",
+      "danish": "Jeg laver en hurtig morgenmadsbowle.",
+      "transliteration": "Jej LAver en HURtig MORgenmads bowle.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I pack a snack for later.",
+      "danish": "Jeg pakker en snack til senere.",
+      "transliteration": "Jej pakKER en snack til senERE.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I take ten deep breaths before leaving.",
+      "danish": "Jeg tager ti dybe vejrtrækninger, før jeg går.",
+      "transliteration": "Jej TAger TI DYbe VEJtrækninger, før jej GÅR.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I buy a coffee on my walk.",
+      "danish": "Jeg køber en kaffe, mens jeg går.",
+      "transliteration": "Jej KØber en KAFfe, mens jej GÅR.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I’ll be honest about my needs.",
+      "danish": "Jeg kan være ærlig om mine behov.",
+      "transliteration": "Jeg kan BÆRE ærlig om MI-ne BEOH-vowb",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I trust my pace, not pressure.",
+      "danish": "Jeg stoler på min rytme, ikke presset.",
+      "transliteration": "Jeg S TOL-er paa min RYM-me, IK-ke P res-set",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I can ask for clarity quickly.",
+      "danish": "Jeg kan bede om klarhed med det samme.",
+      "transliteration": "Jeg kan BE-de om KLAHR-hed ME-d det SAM-me",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I set a boundary without explaining.",
+      "danish": "Jeg kan sætte en grænse uden at forklare.",
+      "transliteration": "Jeg kan SÆt-te en GRÆN-se U-den at FOR-klare",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "My confidence grows with each attempt.",
+      "danish": "Min selvtillid vokser for hvert forsøg.",
+      "transliteration": "min SELV-tillid VOK-ser for HVER-t for-søeg",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I speak up, even when it’s awkward.",
+      "danish": "Jeg siger min mening, selv når det er akavet.",
+      "transliteration": "Jeg SÆ-ger mi-n ME-ning, SELV naar de-t er a-KA-veht",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I can handle silence and move on.",
+      "danish": "Jeg kan klare stilheden og gå videre.",
+      "transliteration": "Jeg kan KLA-re SI-len-heden og GA vi-der",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I want your honesty, always.",
+      "danish": "Jeg vil have din ærlighed, altid.",
+      "transliteration": "Jeg vil have din ÆRLIGHED, ALTID.",
+      "category": "Love",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Stay, even when life gets loud.",
+      "danish": "Bliv, selv når livet bliver højt og travlt.",
+      "transliteration": "BLIV, SELV når LIVET BLIVER højt og TRAVLT.",
+      "category": "Love",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I love how you listen first.",
+      "danish": "Jeg elsker, at du lytter først.",
+      "transliteration": "Jeg ELSKER, at du LYTTER FØRST.",
+      "category": "Love",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Let me carry some of that.",
+      "danish": "Lad mig bære lidt af det.",
+      "transliteration": "LAD mig BÆRE lidt af det.",
+      "category": "Love",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "You make hard conversations gentle.",
+      "danish": "Du gør svære samtaler blide.",
+      "transliteration": "DU gør SVAre SAMtaler BLIDE.",
+      "category": "Love",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I choose your comfort over pride.",
+      "danish": "Jeg vælger din tryghed over stolthed.",
+      "transliteration": "Jeg VÆLGER din TRYGHED over STOLTHED.",
+      "category": "Love",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Your hand finds mine without thinking.",
+      "danish": "Din hånd finder min uden at tænke.",
+      "transliteration": "DIN hånd FINder MIN uden at TÆNKE.",
+      "category": "Love",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I carry my own steadiness today.",
+      "danish": "Jeg bærer min egen ro i dag.",
+      "transliteration": "Jeg bærer min EGEN ro i dag.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I speak up, then keep walking.",
+      "danish": "Jeg siger min mening, og så går jeg videre.",
+      "transliteration": "Jeg Siger min MENing, og så GÅr jeg VIdere.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I set small goals, then act.",
+      "danish": "Jeg sætter små mål, og handler med det samme.",
+      "transliteration": "Jeg sætter små MÅL, og HANdler med det SAMme.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "My body is tired, my will isn’t.",
+      "danish": "Min krop er træt, men min vilje er der.",
+      "transliteration": "Min KROP er TRÆT, men min VILje er der.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I ask for feedback, not perfection.",
+      "danish": "Jeg beder om feedback, ikke perfektion.",
+      "transliteration": "Jeg BEmder om FEEDback, ikke perFEKtion.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I don’t fear delays, I adapt.",
+      "danish": "Jeg frygter ikke forsinkelser, jeg tilpasser mig.",
+      "transliteration": "Jeg FRYgter ikke FORsinKElser, jeg tilPASser mig.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I keep my word even quietly.",
+      "danish": "Jeg holder mit løfte, også når ingen ser det.",
+      "transliteration": "Jeg HOLder mit LØf te, også når INgen ser det.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "What does this workout target?",
+      "danish": "Hvad træner denne øvelse?",
+      "transliteration": "Hvad TRÆNER denne ØVelse?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Is there a quieter time today?",
+      "danish": "Er der en roligere tid i dag?",
+      "transliteration": "Er der en ROligere tid i dag?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Can I try a single class?",
+      "danish": "Kan jeg prøve én enkelt klasse?",
+      "transliteration": "Kan jeg PRØVE én ENKelt klasse?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Do I need my own bands?",
+      "danish": "Skal jeg tage mine egne elastikker med?",
+      "transliteration": "Skal jeg TAge mine EGNE elastiKker MED?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Where do I check in?",
+      "danish": "Hvor tjekker jeg ind?",
+      "transliteration": "Hvor TJEKker jeg IND?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Is late entry allowed for class?",
+      "danish": "Er det okay at komme lidt sent til timen?",
+      "transliteration": "Er det OK at KOMme lidt SENT til TImen?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Can I use the locker between sessions?",
+      "danish": "Kan jeg bruge skabet mellem holdene?",
+      "transliteration": "Kan jeg BRUGE SKA bet MELlem HOLDene?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Let’s agree on a deadline.",
+      "danish": "Lad os aftale en deadline.",
+      "transliteration": "Lad os afTALE en DEAdline.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "What’s our must-do list?",
+      "danish": "Hvad er vores must-do liste?",
+      "transliteration": "Hva er VORES must-do LIS te?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Shall we plan for the weather?",
+      "danish": "Skal vi planlægge efter vejret?",
+      "transliteration": "SKAL vi planLÆGge EFter VEJret?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Let’s choose one main activity.",
+      "danish": "Lad os vælge én hovedaktivitet.",
+      "transliteration": "Lad os VÆLge EN HOvedaktivitet.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "We should map out transport too.",
+      "danish": "Vi bør også tænke transporten ind.",
+      "transliteration": "Vi BØR også TÆnke TRANsporTen IND.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Do we need a backup plan?",
+      "danish": "Har vi en plan B?",
+      "transliteration": "Har vi en plan B?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Let’s keep it realistic and simple.",
+      "danish": "Lad os holde det realistisk og enkelt.",
+      "transliteration": "Lad os HOLde det reAListisk og ENKelt.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I stop at the right moment.",
+      "danish": "Jeg stopper på det rigtige tidspunkt.",
+      "transliteration": "Jeg STOP-per på det rig-ti LIGE tids-PUNKT.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I loosen my shoulders, then continue.",
+      "danish": "Jeg sænker skuldrene, og så fortsætter jeg.",
+      "transliteration": "Jeg SÆNK-er SKULD-rne, og så FORTSÆT-ter jeg.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Between tasks, I check my breathing.",
+      "danish": "Imellem opgaver tjekker jeg min vejrtrækning.",
+      "transliteration": "IMEL-lem OP-gav-er TJEK-ker jeg min VEJR-træk-ning.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I choose one calm thing right now.",
+      "danish": "Jeg vælger én rolig ting lige nu.",
+      "transliteration": "Jeg VÆL-ger EN ro-LIG TING li-ge NU.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "My day needs rhythm, not speed.",
+      "danish": "Min dag har brug for rytme, ikke fart.",
+      "transliteration": "Min DAG har BRUG for RYT-me, IK-ke fart.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I drink slowly, not all at once.",
+      "danish": "Jeg drikker langsomt, ikke på én gang.",
+      "transliteration": "Jeg DRIK-ker LANG-SOMT, ikke på EN gang.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "I trade one worry for one next step.",
+      "danish": "Jeg bytter én bekymring ud med næste skridt.",
+      "transliteration": "Jeg BYT-ter EN be-KYM-ring UD med NÆSTE SKRIDT.",
+      "category": "Balance",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Is there a cheaper alternative nearby?",
+      "danish": "Er der en billigere løsning her i nærheden,",
+      "transliteration": "Er der en BILLigere LØSning her i NÆRHeden,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "What’s the exchange rate here?",
+      "danish": "Hvad er vekselkursen her i butikken,",
+      "transliteration": "Hva er VEKselKURSen her i BUTikken,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Can I get a better deal today?",
+      "danish": "Kan jeg få en bedre pris i dag,",
+      "transliteration": "Kan jeg få en BEDre PRIS i DAG,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Is there a shipping fee?",
+      "danish": "Er der et fragtgebyr,",
+      "transliteration": "Er der et FRAGTgebyr,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Do you have a store brand option?",
+      "danish": "Har I også en butiksmærke-variant,",
+      "transliteration": "Har i også en BUTiksMÆRke varIANT,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "Does this include batteries or charger?",
+      "danish": "Følger der batterier eller oplader med,",
+      "transliteration": "FØlger der BATterier elLER OPlaDER med,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T14:10:28.758786"
+    },
+    {
+      "english": "What’s the delivery time to me?",
+      "danish": "Hvor hurtigt kan den leveres til mig,",
+      "transliteration": "Hvor HURtigt kan den LEVeres til MIG,",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T14:10:28.758786"
     }
   ],
-  "last_updated": "2026-12-15T22:54:34.823355"
+  "last_updated": "2026-12-16T14:10:28.758786"
 }
