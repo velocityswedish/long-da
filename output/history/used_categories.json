@@ -1187,7 +1187,39 @@
     {
       "category": "Shopping & Prices",
       "date": "2026-12-16"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-17"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-17"
     }
   ],
-  "last_updated": "2026-12-16T14:10:28.781240"
+  "last_updated": "2026-12-17T09:33:36.835041"
 }
