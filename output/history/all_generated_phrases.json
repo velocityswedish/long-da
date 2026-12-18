@@ -31719,7 +31719,399 @@
       "transliteration": "Jeg har FYLDT op med MAD-pak-ke-snacks til i MOR-gen.",
       "category": "Family & Home",
       "generated_at": "2026-12-17T09:33:36.813925"
+    },
+    {
+      "english": "I forgive you, and I stay firm.",
+      "danish": "Jeg tilgiver dig, og jeg holder fast.",
+      "transliteration": "Jeg tilgiveR dig, oG jeg holdeR fast",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "No revenge, just a cleaner start.",
+      "danish": "Ingen hævn, bare en ren start.",
+      "transliteration": "IngeN hævn, baRe en reN start",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I can forgive, but not forget.",
+      "danish": "Jeg kan tilgive, men jeg glemmer ikke.",
+      "transliteration": "Jeg kaN tilgive, men jeg glemmeR ikke",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Let’s repair, not repeat that pain.",
+      "danish": "Lad os reparere, ikke gentage smerten.",
+      "transliteration": "La os repaReRe, ikke genTAge smerten",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I accept your apology, with care.",
+      "danish": "Jeg tager imod din undskyldning, med omhu.",
+      "transliteration": "Jeg taGer imod din undSkiLDning, med OMhu",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I’ll forgive, but I need time alone.",
+      "danish": "Jeg kan tilgive, men jeg har brug for tid alene.",
+      "transliteration": "Jeg kaN tilgive, men jeg haR BRUG for tid ALene",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I choose peace, even if it stirs me.",
+      "danish": "Jeg vælger fred, selv om det rører mig.",
+      "transliteration": "Jeg vælger FRED, selv oM det RØrer mig",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I let myself rest, guilt-free.",
+      "danish": "Jeg giver mig selv lov til at hvile, uden dårlig samvittighed.",
+      "transliteration": "i giver mig SELV lov til at HVIle, uden DÅrlig samvitTIhed",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I thank my body for today.",
+      "danish": "Jeg takker min krop for det i dag.",
+      "transliteration": "jeg TAKker min KROP for det i dag",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I move my body just to feel.",
+      "danish": "Jeg bevæger min krop bare for at mærke livet.",
+      "transliteration": "jeg BÆvægger min KROP bare for at MÆrke LIvet",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "A small win, and I’m proud.",
+      "danish": "En lille sejr, og jeg er stolt.",
+      "transliteration": "en LIlle SEJR, og jeg er STOLT",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I unclench my jaw, right now.",
+      "danish": "Jeg løsner min kæbe, lige nu.",
+      "transliteration": "jeg LØsner min KÆbe, LIge nu",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I call it a good day, anyway.",
+      "danish": "Jeg kalder det en god dag, alligevel.",
+      "transliteration": "jeg KALder det en god DAG, aLLigevel",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I choose one good thing to keep.",
+      "danish": "Jeg vælger én god ting at holde fast i.",
+      "transliteration": "jeg VÆlger EN god TING at HOLde fast i",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Where is the check-in desk?",
+      "danish": "Hvor er skranken til indtjekning?",
+      "transliteration": "VOR er SKRANKEN til IND-tjekning?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Can I change my flight time?",
+      "danish": "Kan jeg ændre min flyvetid?",
+      "transliteration": "KAN jeg ÆN-dre min FLY-ve-tid?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Do you have a baggage scale here?",
+      "danish": "Har I en vægt til bagage her?",
+      "transliteration": "HAR I en VÆGT til BA-gage her?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Is there a direct bus to downtown?",
+      "danish": "Kører der en direkte bus til centrum?",
+      "transliteration": "KØR-er der en DI-REK-te BUS til CEN-trum?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Where do I catch the airport train?",
+      "danish": "Hvor tager man lufthavnstoget?",
+      "transliteration": "VOR TA-ger man LUFTHAVNS-tog-et?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Do I need to reserve a seat?",
+      "danish": "Skal jeg reservere et sæde?",
+      "transliteration": "SKAL JEg re-SER-vere et SÆ-de?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Can I get help with my suitcase?",
+      "danish": "Kan I hjælpe mig med min kuffert?",
+      "transliteration": "KAN I HJÆlpe mig med min KUF-ferT?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "The sky is bright, not warm though.",
+      "danish": "Himlen er klar, men ikke rigtig varm.",
+      "transliteration": "Himlen er KLAR, men ikke rigTIG varm.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "It’s breezy, but I’m not cold.",
+      "danish": "Det blæser en smule, men jeg fryser ikke.",
+      "transliteration": "Det BLÆSER en SMULE, men jeg FRYSER ikke.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Do you feel that sudden chill?",
+      "danish": "Kan du også mærke det der pludselige kuldeglimt?",
+      "transliteration": "Kan du OGSÅ mærke det der P L U D S E L I G e kulDEglimt?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I’m carrying sunglasses just in case.",
+      "danish": "Jeg tager solbriller med, bare for en sikkerheds skyld.",
+      "transliteration": "Jeg TAger SOLbriller MED, BARE for en SIKkerheds SKYLD.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "This wind dries everything so fast.",
+      "danish": "Den vind tørrer jo alt så hurtigt.",
+      "transliteration": "Den VIND TØRRer jo ALT så HURtigt.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "The forecast says clear skies later.",
+      "danish": "Vejrudsigten siger, at det bliver klart senere.",
+      "transliteration": "VejRUDSIGten si-ger, at det BIver klart SE N E R E.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Everything feels damp, even the sidewalks.",
+      "danish": "Alt føles fugtigt, også fortovene.",
+      "transliteration": "ALT føles FUGTIGT, også FORtovene.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I agree, that’s the best call.",
+      "danish": "Jeg er enig, det er det bedste valg.",
+      "transliteration": "Jeg er enig, det er DET bedste VAIG.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Exactly, you nailed my concern.",
+      "danish": "Præcis, du ramte min bekymring.",
+      "transliteration": "PRÆCIS, du ramte min BEKYMRING.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I can live with that.",
+      "danish": "Jeg kan sagtens leve med det.",
+      "transliteration": "Jeg kan SA GENS leve med det.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I agree, and here’s the reason.",
+      "danish": "Jeg er enig, og her er grunden.",
+      "transliteration": "Jeg er ENIG, og her er GRUNDEN.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I hear you, but I’m unconvinced.",
+      "danish": "Jeg hører dig, men jeg er ikke overbevist.",
+      "transliteration": "Jeg HØRER dig, men jeg er ikke OVERBEVIST.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I don’t agree, but that’s fair.",
+      "danish": "Jeg er ikke enig, men det er fair.",
+      "transliteration": "Jeg er ikke ENIG, men det er FAIR.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "That makes sense to me.",
+      "danish": "Det giver mening for mig.",
+      "transliteration": "Det GIVER mening for MIG.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Which ticket type do I need?",
+      "danish": "Hvilken billettype skal jeg bruge?",
+      "transliteration": "Hvilken BIT-te-type skal JEG bru-ge?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Is there a night bus here?",
+      "danish": "Kører der en natbus her?",
+      "transliteration": "KØR-er der en NAT-bus her?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "How often does this line run?",
+      "danish": "Hvor ofte kører denne linje?",
+      "transliteration": "VOR-ofte KØR-er den-ne LIN-je?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Where is the nearest transfer point?",
+      "danish": "Hvor er nærmeste skiftepunk t?",
+      "transliteration": "VOR er NÆRM-este skif-te-PUNKT?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I’m getting on at the front.",
+      "danish": "Jeg går ind foran.",
+      "transliteration": "JEG går IND FØ-REN.",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Do I need to buy tickets online?",
+      "danish": "Skal jeg købe billetter online?",
+      "transliteration": "SKAL JEG Kø-be BI-læt-ter ON-lin e?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "My phone ticket is working, right?",
+      "danish": "Min mobilbillet virker, ikke?",
+      "transliteration": "MIN mo-BIL-bil-let VÆR-ker, IK- ke?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Do you have allergy-friendly options?",
+      "danish": "Har I retter, der passer ved allergi?",
+      "transliteration": "Har I RETTER, der PAS-ser ved AL-ler-gi?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I’ll take the smallest portion.",
+      "danish": "Jeg tager den mindste portion, tak.",
+      "transliteration": "Jeg TAK-er den MIN-dste POR-tion, tak.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Can I change the side dish?",
+      "danish": "Kan jeg bytte til en anden tilbehør?",
+      "transliteration": "Kan jeg BYT-te til en AN-den TIL-behør?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Do you have low-carb options?",
+      "danish": "Har I nogen low carb retter?",
+      "transliteration": "Har I NO-gen low CARB RET-ter?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "What bread comes with it?",
+      "danish": "Hvilket brød følger med?",
+      "transliteration": "HVilk-et BRØD FØL-ger med?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Can I get a to-go box?",
+      "danish": "Kan jeg få en madkasse med, tak?",
+      "transliteration": "Kan jeg få en MAD-kas-se med, tak?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Could we add an extra side?",
+      "danish": "Kan vi få ekstra tilbehør, tak?",
+      "transliteration": "Kan vi få EK-stra TIL-behør, tak?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Hi, can I reach you now?",
+      "danish": "Hej, kan jeg få fat i dig nu?",
+      "transliteration": "Hej, kan jeg faa fat i dig NU?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Could you call when you arrive?",
+      "danish": "Kan du ringe, når du er fremme?",
+      "transliteration": "Kan du RINGe, naar du er FREmme?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I’ll call you back in an hour.",
+      "danish": "Jeg ringer tilbage om en time.",
+      "transliteration": "Jeg RINGER tilBAge OM en TIME.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "This is urgent, please pick up.",
+      "danish": "Det her er vigtigt, kan du tage den?",
+      "transliteration": "Det HER er VIGtigt, kan du TAge den?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "I got disconnected, can we try again?",
+      "danish": "Jeg blev afbrudt, kan vi prøve igen?",
+      "transliteration": "Jeg BLEV afBRUDt, kan vi PRØve iGEN?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Please call me after lunch.",
+      "danish": "Ring til mig efter frokost, tak.",
+      "transliteration": "Ring til MIG EFter FROkost, tak.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T09:23:39.258769"
+    },
+    {
+      "english": "Thanks, I’ll answer on my break.",
+      "danish": "Tak, jeg svarer i min pause.",
+      "transliteration": "Tak, jeg SVARer i min PAuse.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-18T09:23:39.258769"
     }
   ],
-  "last_updated": "2026-12-17T09:33:36.813925"
+  "last_updated": "2026-12-18T09:23:39.258769"
 }
