@@ -32503,7 +32503,399 @@
       "transliteration": "JEG TALER venligt, det LOVER jeg.",
       "category": "Kindness",
       "generated_at": "2026-12-18T22:51:52.184993"
+    },
+    {
+      "english": "Thank you for not rushing me.",
+      "danish": "Tak for ikke at stresse mig.",
+      "transliteration": "Tak for IKKE at STRESSE mig.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Thanks for making room for my feelings.",
+      "danish": "Tak fordi du giver plads til mine følelser.",
+      "transliteration": "Tak for-di du GIV-er PLADS til mi-ne FE-lel-ser.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I appreciate your kindness, even quietly.",
+      "danish": "Jeg værdsætter din venlighed, selv når den er stille.",
+      "transliteration": "Jeg VÆRdsæt-ter din VEN-lig-hed, SELV når den er STIL-le.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Thank you for checking the details with me.",
+      "danish": "Tak fordi du tjekker detaljerne med mig.",
+      "transliteration": "Tak for-di du TJEK-ker de-tal-jER-ne med mig.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I’m thankful for your honesty today.",
+      "danish": "Jeg er taknemmelig for din ærlighed i dag.",
+      "transliteration": "Jeg er takNE-mme-lig for din ÆR-lighed i DAG.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Thanks for helping me find calm again.",
+      "danish": "Tak for at hjælpe mig med at finde ro igen.",
+      "transliteration": "Tak for at HJÆlpe mig med at FIN-de RO iGEN.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I feel lucky for your gentle care.",
+      "danish": "Jeg føler mig heldig over din blide omsorg.",
+      "transliteration": "Jeg FØ-ler mig HEL-dig o-ver din BLI-de OM-sorg.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "What if I fail in public?",
+      "danish": "Hvad hvis jeg fejler offentligt, og det er okay?",
+      "transliteration": "Hvad hvis jeg FEJLER offentligt, og det ER okay?",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Switch roles, I’ll be the viewer.",
+      "danish": "Skift roller, jeg er publikum i dag.",
+      "transliteration": "SKIFT roller, jeg er PUBLIKUM i dag.",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Copy a rhythm, change the words.",
+      "danish": "Kopiér en rytme, skift ordene.",
+      "transliteration": "KOpiER en RYTme, SKIFT ORdene.",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Make three versions before choosing one.",
+      "danish": "Lav tre versioner først, og vælg bagefter.",
+      "transliteration": "Lav TRE VERsioNER først, og VÆLG bagefter.",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Turn off perfection, keep the momentum.",
+      "danish": "Sluk for perfektion, behold momentum.",
+      "transliteration": "Sluk for perFEKtion, beHOLD moMENtum.",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Ask: what would be fun today?",
+      "danish": "Spørg dig selv, hvad der kunne være sjovt i dag.",
+      "transliteration": "SPØRG dig selv, hvad der KUNne være SJOVT i dag.",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Use constraints that scare me a bit.",
+      "danish": "Vælg en begrænsning, der gør mig en smule bange.",
+      "transliteration": "VÆLG en BEgrænsning, der GØR mig en SMULE BANGE.",
+      "category": "Creativity",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Hope finds me in ordinary minutes",
+      "danish": "Håbet finder mig i helt almindelige minutter",
+      "transliteration": "haobet FIND-er mig i HELT almin-del-ige MI-nu-ter",
+      "category": "Hope",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I text hope, and keep going",
+      "danish": "Jeg skriver til håbet, og fortsætter",
+      "transliteration": "jeg SKRI-ver til HAobet, og fort-sæt-ter",
+      "category": "Hope",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I borrow strength from tomorrow’s hope",
+      "danish": "Jeg låner styrke af håbet i morgen",
+      "transliteration": "jeg LÅ-ner STYR-ke af HAobet i MOR-gen",
+      "category": "Hope",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Hope, please make space for me",
+      "danish": "Håb, gør plads til mig, tak",
+      "transliteration": "haob, GØR plads til mig, tak",
+      "category": "Hope",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I choose hope over the next panic",
+      "danish": "Jeg vælger håb frem for den næste panik",
+      "transliteration": "jeg VÆL-ger HAob frem for den NÆSTE pa-nik",
+      "category": "Hope",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Even now, I’m willing to hope",
+      "danish": "Selv nu, er jeg villig til at håbe",
+      "transliteration": "SELv nu, er jeg VIL-lig til at HA-be",
+      "category": "Hope",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I let hope ride my breath today",
+      "danish": "Jeg lader håbet ride med min vejrtrækning i dag",
+      "transliteration": "jeg LA-dar HAobet RID-e med min VEJR-træk-ning i dag",
+      "category": "Hope",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I notice sounds without grabbing them.",
+      "danish": "Jeg lægger mærke til lyde uden at gribe fat i dem.",
+      "transliteration": "Jeg LÆGGER MÆRKE TIL lyde UDEN at GRIBE FAT i dem",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I feel my feet, right under me.",
+      "danish": "Jeg mærker mine fødder lige under mig.",
+      "transliteration": "Jeg MÆRKER miNE fØDDER liGE unDER mig",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I soften my shoulders, just a bit.",
+      "danish": "Jeg lader skuldrene slippe lidt.",
+      "transliteration": "Jeg LADER SKULDRENE slippe LIDT",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I look for one color, calmly.",
+      "danish": "Jeg finder én farve og holder blikket stille.",
+      "transliteration": "Jeg FINDer EN FARVE og HOLDer BLIkket STILle",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I feel my breath in my throat.",
+      "danish": "Jeg mærker åndedrættet i min hals.",
+      "transliteration": "Jeg MÆRKER ÅndedræTTET i min HALS",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I relax my tongue, gently now.",
+      "danish": "Jeg giver min tunge slip, stille og roligt.",
+      "transliteration": "Jeg GIVER min TUNGE slip, STILLe og ROligT",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I straighten my posture, quietly.",
+      "danish": "Jeg retter ryggen op, uden anstrengelse.",
+      "transliteration": "Jeg RETTER rygGEN op, UDEN ANSTRenGELse",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I cut my thumb, it won’t stop bleeding",
+      "danish": "Jeg har skåret mig i tommelen, det stopper ikke med at bløde",
+      "transliteration": "JeG har SKaaret mig i TOMme len, det STOPper IKke med at BLØDE",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "My nose won’t stop bleeding, please help",
+      "danish": "Min næse stopper ikke med at bløde, hjælp mig",
+      "transliteration": "Min NÆ se STOPper IKke med at BLØDE, HJÆlp mig",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I think I’m having an anaphylactic reaction",
+      "danish": "Jeg tror, jeg får en alvorlig allergisk reaktion",
+      "transliteration": "JeG TROR, jeG FÅR en ALvorlig ALler GISK re akTION",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "My throat is tightening, I can’t swallow",
+      "danish": "Min hals snører sig sammen, jeg kan ikke synke",
+      "transliteration": "Min HALS SNØrer sig sam MEN, jeG kan IKke SYNke",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Call 112, I’m having chest pressure",
+      "danish": "Ring 112, jeg har trykken i brystet",
+      "transliteration": "RING 112, jeG har TRYKken i BRYSTet",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I’m confused, something feels really wrong",
+      "danish": "Jeg er forvirret, der er noget, der føles helt galt",
+      "transliteration": "JeG er FOR VIR ret, der er NOget, der FØles helt GALt",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I can’t feel my legs, help me now",
+      "danish": "Jeg kan ikke mærke mine ben, hjælp mig nu",
+      "transliteration": "JeG kan IKke MÆrke MIne BEN, HJÆlp mig NU",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I kept my promise to myself.",
+      "danish": "Jeg holdt mit løfte til mig selv.",
+      "transliteration": "Jeg HOLDT mit LØFTE til mig SELV.",
+      "category": "Success",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I was prepared, and it worked.",
+      "danish": "Jeg var forberedt, og det virkede.",
+      "transliteration": "Jeg VAR forBEREdt, og det VIRKEde.",
+      "category": "Success",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I turned practice into confidence.",
+      "danish": "Jeg omsatte øvelse til selvtillid.",
+      "transliteration": "Jeg OMSATte ØVELSE til SELVtillid.",
+      "category": "Success",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I made time for what matters.",
+      "danish": "Jeg gav tid til det, der betyder noget.",
+      "transliteration": "Jeg GAV tid til det, der beTYDER noget.",
+      "category": "Success",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I said yes, and momentum followed.",
+      "danish": "Jeg sagde ja, og momentum fulgte med.",
+      "transliteration": "Jeg SAIGDE ja, og MOmenTum FULGTE med.",
+      "category": "Success",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Even when I hesitated, I moved.",
+      "danish": "Selv da jeg tøvede, bevægede jeg mig.",
+      "transliteration": "Selv da JEG TØVEde, BEVÆGEde jeg mig.",
+      "category": "Success",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I trusted my process, not my mood.",
+      "danish": "Jeg stolede på min proces, ikke mit humør.",
+      "transliteration": "Jeg STOLEde på min PROces, ikke mit HUMØR.",
+      "category": "Success",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Can I have late checkout, please?",
+      "danish": "Kan jeg få sen checkout, tak?",
+      "transliteration": "KAN je få SEN check-OUT, tak?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Do you have an iron and board?",
+      "danish": "Har I et strygejern og et strygebræt?",
+      "transliteration": "HAR I et STRYge-jERN og et STRYge-brÆT?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Could I get an extra blanket?",
+      "danish": "Kan jeg få et ekstra tæppe?",
+      "transliteration": "KAN je få et EKstra TÆppe?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Is there free parking for guests?",
+      "danish": "Er der gratis parkering til gæster?",
+      "transliteration": "ER der GRA-tis par-KE-ring til GÆSTER?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Do you offer airport shuttle service?",
+      "danish": "Tilbyder I lufthavnstransport?",
+      "transliteration": "tilBYder I LUFT-havns-trans-port?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "What’s the nearest bus stop here?",
+      "danish": "Hvor tæt ligger det nærmeste busstoppested?",
+      "transliteration": "HVOR TÆT LIGger det NÆr-meste BUS-stoppe-STED?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "Can I store my bike safely?",
+      "danish": "Kan jeg opbevare min cykel sikkert?",
+      "transliteration": "KAN je op-be-vARE min CYkel SIKkert?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I set boundaries, gently, today.",
+      "danish": "Jeg sætter blide grænser i dag.",
+      "transliteration": "JeG SÆTTER blide GRÆnser I dag.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I thank my body for carrying me.",
+      "danish": "Jeg takker min krop for at bære mig.",
+      "transliteration": "JeG TAKker min KROP for at BÆre mig.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I trade worry for a next action.",
+      "danish": "Jeg bytter bekymring til en næste handling.",
+      "transliteration": "JeG BYtter beKYMring til en NÆste handLING.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I make space for one good thing.",
+      "danish": "Jeg skaber plads til én god ting.",
+      "transliteration": "JeG SKAber plads til EN god TING.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I let silence do its healing.",
+      "danish": "Jeg lader stilheden gøre sin heling.",
+      "transliteration": "JeG laDER stilHEDen GØre sin HELing.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I choose calm over being right.",
+      "danish": "Jeg vælger ro frem for at have ret.",
+      "transliteration": "JeG VÆlger RO frem for at HAve RET.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T09:02:08.204166"
+    },
+    {
+      "english": "I wash the day off, slowly.",
+      "danish": "Jeg skyller dagens stress væk, langsomt.",
+      "transliteration": "JeG SKYlLER DAgens stress VÆk, LANgsomt.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-19T09:02:08.204166"
     }
   ],
-  "last_updated": "2026-12-18T22:51:52.184993"
+  "last_updated": "2026-12-19T09:02:08.204166"
 }
