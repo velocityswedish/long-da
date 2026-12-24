@@ -34463,7 +34463,399 @@
       "transliteration": "Jeg LUKker ikke LYSET ind, jeg LADER det KOMme",
       "category": "Happiness",
       "generated_at": "2026-12-23T09:47:48.825696"
+    },
+    {
+      "english": "You always check in, even casually.",
+      "danish": "Du tjekker altid ind, selv når det er helt casual.",
+      "transliteration": "du TJEkker ALtid IND, SELV naar det er HELT caSUAL",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "We both fight for each other.",
+      "danish": "Vi kæmper begge for hinanden.",
+      "transliteration": "vi KÆmper BEgge for HIinander",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "You make my boundaries feel respected.",
+      "danish": "Du får mine grænser til at føles respekteret.",
+      "transliteration": "du FAR mine GRÆnser til at FØles reSPEKteret",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "When I mess up, you stay kind.",
+      "danish": "Når jeg roder det til, bliver du ved med at være sød.",
+      "transliteration": "naar jeg ROder det TIL, bliVer du VED med at VÆre SØD",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "You celebrate my effort, not just wins.",
+      "danish": "Du fejrer min indsats, ikke kun sejrene.",
+      "transliteration": "du FEJrer min INdsats, IKke kun SEJrene",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "You lend an ear, no fixing needed.",
+      "danish": "Du giver mig dit øre, uden at prøve at fixe det.",
+      "transliteration": "du GIver mig dit ØRE, Uden at PRØve at FIXe det",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "We tell the truth, gently, together.",
+      "danish": "Vi siger sandheden, blidt, sammen.",
+      "transliteration": "vi SIger SANdheden, BLiDT, SAMmen",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Do people gather for open-air markets?",
+      "danish": "Samler folk sig på udendørs markeder?",
+      "transliteration": "SAM-ler FOLK sig på UD-enDørs MAR-kEder?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Is there a yearly book fair nearby?",
+      "danish": "Er der en årlig bogmesse i nærheden?",
+      "transliteration": "ER der en ÅR-lig BOG-mes-se i NÆR-he-den?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Do families go to village festivals together?",
+      "danish": "Tager familier hen til byfester sammen?",
+      "transliteration": "TA-ger FA-mil-I-er hen til BY-fes-ter SAM-men?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "What do people do on harvest day?",
+      "danish": "Hvad laver folk til høstfest?",
+      "transliteration": "HVAD LA-ver FOLK til HØST-fest?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Do you see classmates at graduation ceremonies?",
+      "danish": "Møder man op til studentafslutning med klassen?",
+      "transliteration": "MØ-der man OP til stuDEN-taF-SLUtn ing med KLAS-sen?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "How do people celebrate their flag day?",
+      "danish": "Hvordan fejrer man flagdagen?",
+      "transliteration": "HVI-lken må-de FÉJR-er man FLAG-da-gen?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Is there a tradition of sauna nights?",
+      "danish": "Er der tradition for saunaaftener?",
+      "transliteration": "ER der TRAD i-tion for SAU-na-AF-ten-er?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I’m on board with that, definitely.",
+      "danish": "Jeg er med på den her, helt sikkert.",
+      "transliteration": "Jeg er MED på den her, helt SIKKERT.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "You make a strong case, I agree.",
+      "danish": "Du har en stærk pointe, det er jeg enig i.",
+      "transliteration": "Du har en STÆRK pointe, det er jeg ENIG i.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I think we’re close, just differ slightly.",
+      "danish": "Jeg synes vi er tæt på hinanden, bare lidt forskellige.",
+      "transliteration": "Jeg synes vi er TÆT på hinanden, bare LIDT forskeLLIGE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Yes, but I’d phrase it a bit differently.",
+      "danish": "Ja, men jeg ville sige det lidt anderledes.",
+      "transliteration": "Ja, men jeg ville SIGE det lidt anderledes.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I agree, and it matches my experience.",
+      "danish": "Jeg er enig, og det passer med min erfaring.",
+      "transliteration": "Jeg er ENIG, og det passer med min ERFARING.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "That’s reasonable, and I can support it.",
+      "danish": "Det lyder rimeligt, og jeg kan godt bakke op.",
+      "transliteration": "Det LYDER RIMELIGT, og jeg kan godt BATKE op.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I’m not convinced, can we revisit it?",
+      "danish": "Jeg er ikke overbevist, kan vi kigge på det igen?",
+      "transliteration": "Jeg er ikke OVERbevist, kan vi KIGge på det igen?",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Can you call before 3, please?",
+      "danish": "Kan du ringe før klokken tre, tak?",
+      "transliteration": "CAN du RINGE FØR KLOKKEN TRE, TAK",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Please send the address by text.",
+      "danish": "Kan du sende adressen via sms, tak?",
+      "transliteration": "KAN du SENDE ADRESSEN VIA SMS, TAK",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Do you have time for a call?",
+      "danish": "Har du tid til et opkald?",
+      "transliteration": "HAR du TID til et OP-KALD",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Text me when you leave the office.",
+      "danish": "Send mig en sms, når du går fra kontoret.",
+      "transliteration": "SEND mig en SMS, NÅR du GÅR FRA KON-TO-RET",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I just sent a link, please check.",
+      "danish": "Jeg har lige sendt et link, kan du tjekke?",
+      "transliteration": "JEG har LI-ge SENDT et LINK, KAN du TJEKKE",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Can we reschedule our call?",
+      "danish": "Kan vi flytte vores opkald?",
+      "transliteration": "KAN vi FLYTTE VORES OP-KALD",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Call me after the meeting ends.",
+      "danish": "Ring til mig, når mødet slutter.",
+      "transliteration": "RING til MIG, når MØ-DET SLUT-Ter",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Who wants to sing first?",
+      "danish": "Hvem vil synge først?",
+      "transliteration": "HVEM vil synge FØRST?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Let’s make a toast to you.",
+      "danish": "Lad os skåle for dig.",
+      "transliteration": "LAD os SKÅL-e for DIG",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Pass the snacks, please, my friend.",
+      "danish": "Giv lige snacks videre, tak.",
+      "transliteration": "GIV lige SNACKS viDERE, TAK",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Dinner smells amazing, seriously.",
+      "danish": "Maden dufter fantastisk, virkelig.",
+      "transliteration": "MA-den DUF-ter fanTASTISK, reELIG",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Party game time, grab a seat.",
+      "danish": "Nu er det tid til selskabslege, tag en plads.",
+      "transliteration": "NU er det TID til SELSKABS-lege, TAG en PLADS",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I brought sparkling water for everyone.",
+      "danish": "Jeg har bragt danskvand til alle.",
+      "transliteration": "JEG har BRAGT DAN-sk-vand til ALLE",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Okay, cake time, plates on!",
+      "danish": "Okay, nu er det kagetid, tallerkner frem!",
+      "transliteration": "O-KAY, NU er det KA-ge-tid, TA-ller-ken-er FREM",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Motivation, meet my five-minute start.",
+      "danish": "Motivation, mød min fem minutters start.",
+      "transliteration": "Motivation, mød min FEM MINUTTERS start.",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Say it first, then do it.",
+      "danish": "Sig det først, så gør du det.",
+      "transliteration": "Sig det FØRST, så GØR du det.",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I move, even if I feel off.",
+      "danish": "Jeg bevæger mig, selv når jeg ikke har lyst.",
+      "transliteration": "JEG BEVÆGER mig, SELV når jeg ikke har LYST.",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Make a tiny promise to yourself.",
+      "danish": "Lav et lille løfte til dig selv.",
+      "transliteration": "LAV et LILLE løfte til dig SELV.",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Reward yourself with progress, not perfection.",
+      "danish": "Beløn dig selv med fremgang, ikke perfektion.",
+      "transliteration": "BEløn dig selv med FREMGANG, ikke perFEKTION.",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Pick one next step, right now.",
+      "danish": "Vælg ét næste skridt, lige nu.",
+      "transliteration": "VÆLG ét NÆSTE skridt, LIGE NU.",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Keep it light, then build consistency.",
+      "danish": "Hold det let, og byg konsistens.",
+      "transliteration": "Hold det LET, og BYG KONSISTENS.",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Is the wind coming from the sea?",
+      "danish": "Kommer vinden ind fra havet?",
+      "transliteration": "KOM-mer vin-den ind FRA ha-vet?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "My phone says it feels colder.",
+      "danish": "Min telefon siger, at det føles koldere.",
+      "transliteration": "Min TE-le-fon si-ger, at det FØ-les KOLD-ere.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "The sky is gray, but calm.",
+      "danish": "Himlen er grå, men det føles roligt.",
+      "transliteration": "HIM-len er GRÅ, men det føles RO-ligt.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Do you hear thunder in the distance?",
+      "danish": "Kan du høre torden i det fjerne?",
+      "transliteration": "KAN du HØ-re TOr-den i det FJER-ne?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I think it’s going to clear up.",
+      "danish": "Jeg tror, det kommer til at klare op.",
+      "transliteration": "Jeg TROR, det KOM-mer til at KLA-re OP.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "That drizzle stopped so suddenly.",
+      "danish": "Den lette regn stoppede så pludseligt.",
+      "transliteration": "Den LET-te regn STOP-pede så PLODS-elig.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "It’s warm enough for no jacket.",
+      "danish": "Det er varmt nok til ikke at tage en jakke.",
+      "transliteration": "Det er VART nok til ikke at TA ge en JAK-ke.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Could I get the menu in English?",
+      "danish": "Kan jeg få menukortet på engelsk, tak?",
+      "transliteration": "Kan jeg fa menukortet pA engelsk, tak?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "I’m in a hurry, quick meal?",
+      "danish": "Jeg har travlt, hvad kan I lave hurtigt?",
+      "transliteration": "Jeg har travlt, hvad kan I lave hurtigt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Can I get it without onions?",
+      "danish": "Kan jeg få det uden løg?",
+      "transliteration": "Kan jeg fa det uden Loeg?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Do you have any hot sauces?",
+      "danish": "Har I en stærk sauce, eller chili?",
+      "transliteration": "Har I en STaERK sauce, eller chili?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Could I get my steak well done?",
+      "danish": "Kan jeg få bøf gennemstegt?",
+      "transliteration": "Kan jeg fa bof genEMstegt?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Can we get two waters, please?",
+      "danish": "Kan vi få to vand, tak?",
+      "transliteration": "Kan vi fa to vand, tak?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Do you offer gluten-free bread?",
+      "danish": "Har I glutenfrit brød?",
+      "transliteration": "Har I glutenfrit BRoED?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T10:02:34.351626"
     }
   ],
-  "last_updated": "2026-12-23T09:47:48.825696"
+  "last_updated": "2026-12-24T10:02:34.351626"
 }
