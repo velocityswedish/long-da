@@ -34855,7 +34855,399 @@
       "transliteration": "Har I glutenfrit BRoED?",
       "category": "Ordering Food & Dining",
       "generated_at": "2026-12-24T10:02:34.351626"
+    },
+    {
+      "english": "Where is security check?",
+      "danish": "Hvor er sikkerhedskontrollen?",
+      "transliteration": "Hvor er SIkkERHEdskontroLlen?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Do I take a ticket for security?",
+      "danish": "Skal jeg tage en købillet til sikkerhed?",
+      "transliteration": "Skal jeg tage en KOebillet til SIkkERHEd?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "How long does passport control take?",
+      "danish": "Hvor lang tid tager pas-kontrollen?",
+      "transliteration": "Hvor LANG tid taGER pas-kontrollen?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I missed my boarding announcement, sorry.",
+      "danish": "Undskyld, jeg hørte ikke opkaldet ved gaten.",
+      "transliteration": "Undskyld, jeg hørTE ikKE OPkaldet ved gaTen.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Can I check in online here?",
+      "danish": "Kan jeg tjekke ind online her?",
+      "transliteration": "Kan jeg TJEkke IND onLINE her?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Where is the gate for my return flight?",
+      "danish": "Hvor er gaten til min returrejse?",
+      "transliteration": "Hvor er gaTen til min reTURrejse?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Is there a fast bag drop desk?",
+      "danish": "Er der en hurtig indlevering af kufferter?",
+      "transliteration": "Er der en HURtig INDleveRing af KUfFErter?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I’m not rushing this decision.",
+      "danish": "Jeg skynder mig ikke med den beslutning.",
+      "transliteration": "Jeg SKYNDER mig ikke med den BEslutning.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Let’s take our time with details.",
+      "danish": "Lad os tage os god tid med detaljerne.",
+      "transliteration": "LAD os ta os GOD tid med detaLJERne.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I’ll wait, then I’ll follow up.",
+      "danish": "Jeg venter, og så følger jeg op.",
+      "transliteration": "Jeg VENter, og SÅ følger jeg OP.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Give me a moment to check it.",
+      "danish": "Giv mig et øjeblik til at tjekke det.",
+      "transliteration": "Giv mig et ØJeblik til at TJEKke det.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "We can slow down, it’s okay.",
+      "danish": "Vi kan sætte tempoet ned, det er helt okay.",
+      "transliteration": "Vi kan SÆtte TEMpoet ned, det er helt OKEY.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I’ll stay patient while you sort it.",
+      "danish": "Jeg holder mig rolig, mens du får styr på det.",
+      "transliteration": "Jeg HOlder mig roLIG, mens DU får STYR på det.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Trust the process, step by step.",
+      "danish": "Tro på processen, skridt for skridt.",
+      "transliteration": "Tro på proCESsen, SKRIDt for SKRIDt.",
+      "category": "Patience",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Hope, I can handle this.",
+      "danish": "Håb, jeg kan godt klare det her.",
+      "transliteration": "HÅB, jeg kan GODT KLARE det her.",
+      "category": "Hope",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I breathe, and hope returns.",
+      "danish": "Jeg trækker vejret, og håbet kommer tilbage.",
+      "transliteration": "Jeg TRÆKker VEJret, og HÅbet KOMmer TIbage.",
+      "category": "Hope",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I wait, but I don’t quit.",
+      "danish": "Jeg venter, men jeg giver ikke op.",
+      "transliteration": "Jeg VENTER, men jeg GIVER ikke OP.",
+      "category": "Hope",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Hope helps me walk through fear.",
+      "danish": "Håb hjælper mig igennem frygten.",
+      "transliteration": "HÅB HJÆLPer mig igenNEM frygten.",
+      "category": "Hope",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I trust the sunrise I can’t see.",
+      "danish": "Jeg tror på morgenen, jeg ikke kan se endnu.",
+      "transliteration": "Jeg TROR på MORgenen, jeg IKKE kan SE ennu.",
+      "category": "Hope",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "My heart keeps looking for light.",
+      "danish": "Mit hjerte leder stadig efter lys.",
+      "transliteration": "MIT HJERte LEDer S†adig efter LYS.",
+      "category": "Hope",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I choose hope when the room feels heavy.",
+      "danish": "Jeg vælger håb, når rummet føles tungt.",
+      "transliteration": "Jeg VÆLger HÅb, når RUMmet FØles TUNGt.",
+      "category": "Hope",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Thanks for hearing me out today.",
+      "danish": "Tak fordi du lyttede til mig i dag.",
+      "transliteration": "T AK fordi du LY ttedE til mig i dag",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I appreciate your kindness right now.",
+      "danish": "Jeg værdsætter din venlighed lige nu.",
+      "transliteration": "JEG VÆR d-sætter din VEN lig-hed LI ge nu",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Thank you for the small encouragement.",
+      "danish": "Tak for den lille opmuntring.",
+      "transliteration": "TAK for den LIL le OP mun tring",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I’m grateful you stayed on my side.",
+      "danish": "Jeg er taknemmelig for, at du stod på min side.",
+      "transliteration": "JEG er tak nemme lig for at du STOD på min SI de",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Thanks for making things lighter for me.",
+      "danish": "Tak fordi du gjorde det lettere for mig.",
+      "transliteration": "TAK fordi du GI orde de LET tere for mig",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Thank you for not making it a big deal.",
+      "danish": "Tak fordi du ikke gjorde det til et stort problem.",
+      "transliteration": "TAK fordi du IK ke gjorde det til et STORT prob lem",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I’m thankful for your steady reassurance.",
+      "danish": "Jeg er taknemmelig for din rolige tryghed.",
+      "transliteration": "JEG er tak nemmelig for din RO lige TRYG he d",
+      "category": "Gratitude",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I bring attention back to now.",
+      "danish": "Jeg bringer opmærksomheden tilbage til nu.",
+      "transliteration": "Jeg bringer opmærksomheden tilbage tiL nu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Notice a sound, then let it pass.",
+      "danish": "Læg mærke til en lyd, og lad den passere.",
+      "transliteration": "Laeg maerke til en lyd, og lad den paSsere.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I scan my body, head to toe.",
+      "danish": "Jeg mærker hele kroppen, fra hoved til tå.",
+      "transliteration": "Jeg maerker hele korPpen, fra hoVed til tå.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I soften my grip on the moment.",
+      "danish": "Jeg slipper spændet i øjeblikket.",
+      "transliteration": "Jeg slipPer spæ n d et i Øjeblikket.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I feel my jaw unclench, slowly.",
+      "danish": "Jeg løsner kæben stille og roligt.",
+      "transliteration": "Jeg loessner Kæben stiLle og roLi gt.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I watch thoughts without following them.",
+      "danish": "Jeg ser tanker komme og gå uden at følge dem.",
+      "transliteration": "Jeg ser tanKer komme og gå uden at føLge dem.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I return to the breath, gently.",
+      "danish": "Jeg vender tilbage til vejrtrækningen, blidt.",
+      "transliteration": "Jeg venDer tilbage til vejrtraeknIng en, Bli dt.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I did the work, now I see results.",
+      "danish": "Jeg gjorde arbejdet, nu kan jeg se resultater.",
+      "transliteration": "JEg GJORde arbejdet, nu kan jeg SE resultater",
+      "category": "Success",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I kept going, even when it was messy.",
+      "danish": "Jeg blev ved, selv da det var lidt rodet.",
+      "transliteration": "JEg BLEV ved, SELV da det var lidt ROdet",
+      "category": "Success",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I chose the hard thing, and it paid off.",
+      "danish": "Jeg valgte det svære, og det betalte sig.",
+      "transliteration": "JEg VALgte det SVÆre, og det BEtalte sig",
+      "category": "Success",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I moved through fear, and I won.",
+      "danish": "Jeg gik igennem frygt, og jeg vandt.",
+      "transliteration": "JEg GIK igennem FRYGT, og JEg VANt",
+      "category": "Success",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I stayed with it, and things changed.",
+      "danish": "Jeg blev ved, og tingene ændrede sig.",
+      "transliteration": "JEg BLEV ved, og TINGene ÆNdrede sig",
+      "category": "Success",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "My plan is solid, and I follow it.",
+      "danish": "Min plan er stærk, og jeg følger den.",
+      "transliteration": "Min PLAN er STÆrk, og JEg FøLger den",
+      "category": "Success",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I handled the problem with calm confidence.",
+      "danish": "Jeg tog fat i problemet med rolig selvtillid.",
+      "transliteration": "JEg TAG fat i PROblemet med ROlig selvtillid",
+      "category": "Success",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I think I’m having stroke symptoms",
+      "danish": "Jeg tror, jeg får et slagtilfælde",
+      "transliteration": "JEG tror, jeg FÅR et SLAGTILFÆLDE",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Face drooping on one side, help",
+      "danish": "Den ene side af mit ansigt falder",
+      "transliteration": "DEN ene SIDE af mit ANSIGT falder",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Weakness in my arm, I need help",
+      "danish": "Jeg er svag i min arm, jeg har brug for hjælp",
+      "transliteration": "Jeg er SVAG i min ARM, jeg har BRUG for HJÆLP",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Sudden severe headache, call 112",
+      "danish": "Pludselig, voldsom hovedpine, ring 112",
+      "transliteration": "PLUDSELIG, VOLDsom HOVEDPINE, RING 112",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Neck stiffness and fever, I’m scared",
+      "danish": "Stiv nakke og feber, jeg er bange",
+      "transliteration": "STIV NAKKE og FEEEEber, jeg er BANGE",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I’m burning and I can’t swallow",
+      "danish": "Jeg brænder i halsen, og jeg kan ikke synke",
+      "transliteration": "JEG BRÆNDER i HALSEN, og jeg kan IKKE synke",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Hot tea went down the wrong way",
+      "danish": "Jeg fik noget galt i halsen, det gik ned den forkerte vej",
+      "transliteration": "Jeg FIK noget GALT i HALSEN, det GIK ned den FORKERTE vej",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I build it in layers, slowly",
+      "danish": "Jeg bygger det lag for lag, roligt",
+      "transliteration": "jeg BYG-ger det LAG for LAG, ro-ligt",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Make a quick mood board today",
+      "danish": "Lav et hurtigt moodboard i dag",
+      "transliteration": "lav et HUR-tigt MOOD-board i dag",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I try the same idea twice",
+      "danish": "Jeg prøver den samme idé to gange",
+      "transliteration": "jeg PRØ-ver den SAM-me i-DE to GAN-ge",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I swap styles, not the content",
+      "danish": "Jeg skifter stil, men beholder indholdet",
+      "transliteration": "jeg SKIF-ter STIL, men be-HOL-der INHOLD-et",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "Let it surprise me halfway",
+      "danish": "Lad det overraske mig halvvejs",
+      "transliteration": "lad det o-ver-RAS-ke mig HALV-vejs",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I change the color to begin",
+      "danish": "Jeg skifter farve først, bare for at starte",
+      "transliteration": "jeg SKIF-ter FAR-ve FØRST, ba-re for at STAR-te",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T10:08:41.548527"
+    },
+    {
+      "english": "I turn silence into space",
+      "danish": "Jeg gør stilhed til plads",
+      "transliteration": "jeg GØR S TIL-hed til PLADS",
+      "category": "Creativity",
+      "generated_at": "2026-12-25T10:08:41.548527"
     }
   ],
-  "last_updated": "2026-12-24T10:02:34.351626"
+  "last_updated": "2026-12-25T10:08:41.548527"
 }
