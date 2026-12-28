@@ -36031,7 +36031,399 @@
       "transliteration": "Lad os VÆLge en RUte og TA ge AFsted.",
       "category": "Making Plans",
       "generated_at": "2026-12-27T10:01:25.499322"
+    },
+    {
+      "english": "Where is the metro entrance nearby?",
+      "danish": "Hvor er der en metro-indgang i nærheden?",
+      "transliteration": "VOHR er der en MEtro-INg-ang i NÆR-hed-en?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Is there a tram stop around here?",
+      "danish": "Er der et sporvognsstoppested i nærheden?",
+      "transliteration": "ER der et SPOHR-vogn-stoPPe-sted i NÆR-hed-en?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "How far is it to the river?",
+      "danish": "Hvor langt er der til floden?",
+      "transliteration": "VOHR LANGT er der TIL FLO-den?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Can you show me the way to stop A?",
+      "danish": "Kan du vise mig vejen til stoppested A?",
+      "transliteration": "KAH du VISE mig VEJen til STOPpe-sted A?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "What’s the quickest route to the park?",
+      "danish": "Hvad er den hurtigste vej til parken?",
+      "transliteration": "HVA-d er den HUR-tigste VEJ til PARK-en?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Do I turn left at the bakery?",
+      "danish": "Skal jeg dreje til venstre ved bageren?",
+      "transliteration": "SkaL JE g DRE-ye til VEN-stre ved BA-ge-ren?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Is the route mostly flat?",
+      "danish": "Er ruten mest flad?",
+      "transliteration": "ER RU-ten MEST flæd?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I start a load of laundry today",
+      "danish": "Jeg sætter en vask over i dag.",
+      "transliteration": "Jeg SATter en VASK o-ver i DAG.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I drink a glass of water first",
+      "danish": "Jeg drikker et glas vand først.",
+      "transliteration": "Jeg DRIkker et GLAS VANd FØrst.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I eat breakfast, then check the weather",
+      "danish": "Jeg spiser morgenmad, og tjekker vejret.",
+      "transliteration": "Jeg SPIser MORgenMAD, og TJEkker VEJret.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I pack lunch for work before leaving",
+      "danish": "Jeg pakker min madpakke, inden jeg går.",
+      "transliteration": "Jeg PAKker min MADpakke, inDEN jeg GÅr.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I take a quick shower and go",
+      "danish": "Jeg tager et hurtigt bad og går.",
+      "transliteration": "Jeg TAger et HURtigt BAD og GÅr.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I make coffee, then wipe the table",
+      "danish": "Jeg laver kaffe, og tørrer bordet af.",
+      "transliteration": "Jeg LAver KAffe, og TØrrer BORdet af.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I reply to one message right away",
+      "danish": "Jeg svarer på én besked med det samme.",
+      "transliteration": "Jeg SVARer på EN BEsked med det SAMme.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I can do the next tiny step",
+      "danish": "Jeg kan klare det næste lille skridt",
+      "transliteration": "Jeg kan KLARE det NÆSTE lille SKRIDT",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I stay, even when it's boring",
+      "danish": "Jeg bliver, selv når det er kedeligt",
+      "transliteration": "Jeg BLIVER, SELV når det er KEDELIGT",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I keep my pace, not my mood",
+      "danish": "Jeg holder tempoet, ikke humøret",
+      "transliteration": "Jeg HOLDer TEMPOet, IKKE HUmøret",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I do it while it feels hard",
+      "danish": "Jeg gør det, selv når det føles svært",
+      "transliteration": "Jeg GØR det, SELV når det FøLES SVÆRT",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "One more try, then I rest",
+      "danish": "Et forsøg mere, så hviler jeg",
+      "transliteration": "ET forSØG MERe, SÅ HVILER jeg",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I don’t quit mid-sentence, I finish",
+      "danish": "Jeg dropper ikke, jeg færdiggør det",
+      "transliteration": "Jeg DROPPer IKKE, JEG FÆRDIGGØR det",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I answer myself, not my doubts",
+      "danish": "Jeg svarer mig selv, ikke mine tvivl",
+      "transliteration": "Jeg SVA Rer mig SELV, IKKE mine TVIVL",
+      "category": "Perseverance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Can you resend the invoice please?",
+      "danish": "Kan du sende fakturaen igen, tak?",
+      "transliteration": "Kan du SEND-e fak-TU-ra-en I-gen, tak?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Where can I sign in here?",
+      "danish": "Hvor logger jeg ind her?",
+      "transliteration": "Hvor LOG-ger jeg IND her?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Could you share the updated folder?",
+      "danish": "Kan du dele den opdaterede mappe?",
+      "transliteration": "Kan du DE-le den op-DA-te-re-de MAP-pe?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Please add this to my tasks.",
+      "danish": "Kan du tilføje det til mine opgaver?",
+      "transliteration": "Kan du til-FØ-je det til MI-ne OP-gav-er?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I need a visitor badge today.",
+      "danish": "Jeg skal bruge et besøgsbadge i dag.",
+      "transliteration": "Jeg skal BRU-ge et BE-søgs BADGE i DAG.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Who approves refunds here?",
+      "danish": "Hvem godkender tilbagebetalinger her?",
+      "transliteration": "Hvem GOD-ken-der til-BA-ge-bet-al-inger her?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Do we have printer toner in stock?",
+      "danish": "Har vi toner på lager til printeren?",
+      "transliteration": "Har vi TON-er på LA-ger til PRIn-ter-en?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "What classes are best for fat loss?",
+      "danish": "Hvilke hold passer bedst til fedttab?",
+      "transliteration": "VIL-ke hold PAs-ser BEDst til FEDT-tab?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Do you have Pilates or core training?",
+      "danish": "Har I pilates eller core-træning?",
+      "transliteration": "HAR I pi-LA-tes el-ler KOR-træ-ning?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Can I shower here after my workout?",
+      "danish": "Kan jeg tage et bad her efter træning?",
+      "transliteration": "KAN jeg TA-ge et BAD heR EF-ter TRÆ-ning?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Where can I stretch without blocking?",
+      "danish": "Hvor kan jeg strække ud uden at være i vejen?",
+      "transliteration": "HVOR kan jeg STRÆK-ke UD uDEN at VÆ-re i VE-j en?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Do I need to bring my own lock?",
+      "danish": "Skal jeg medbringe en lås til skabet?",
+      "transliteration": "SKAL jeg MED-brin-ge en LÅS til ska-bet?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Is it okay to use my own headphones?",
+      "danish": "Må jeg gerne bruge mine egne hovedtelefoner?",
+      "transliteration": "MÅ jeg ger-ne BRU-ge MI-ne EG-ne HØ-ved-TE-le-fø-ner?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "How busy is the gym at 6 pm?",
+      "danish": "Hvor travlt er der i fitnesscenteret klokken seks?",
+      "transliteration": "HVOR TRA-vlt er der i F I N E S-sen-tre-tet KLOK-k en SEK s?",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Recommend a Danish place to wander.",
+      "danish": "Kan du anbefale et sted i Danmark at gå på opdagelse i?",
+      "transliteration": "Ka du anbefale et sted i Danmark at gå på opdagelse i?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Give me a Danish art idea today.",
+      "danish": "Hvad er en simpel dansk kunstidé, jeg kan prøve i dag?",
+      "transliteration": "Hva er en simpel dansk kunstidé, jeg kan prÖve i dag?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I want inspiration from street sounds.",
+      "danish": "Jeg får idéer af byens lyde, kan du hjælpe mig?",
+      "transliteration": "Je går idéer af byens lyde, ka du hjælpe mig?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "How do Danes reset mentally fast?",
+      "danish": "Hvordan nulstiller man sig hurtigt, ligesom man gør i Danmark?",
+      "transliteration": "Hvordan nulstiller man sig hurtigt, ligesom man gør i Danmark?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Suggest a Danish word that inspires.",
+      "danish": "Hvilket dansk ord giver dig energi, og hvorfor?",
+      "transliteration": "Hvilket dansk ord giver dig ENERG i, og hvorfor?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Point me to a Danish playlist mood.",
+      "danish": "Kan du pege mig hen på en dansk playliste, der løfter humøret?",
+      "transliteration": "Ka du pege mig hEN på en dansk playliste, der LØfter humøret?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I need gentle creative momentum right now.",
+      "danish": "Jeg har brug for stille kreativ fremdrift, hvad kan jeg starte med?",
+      "transliteration": "Je har brug for stille kreativ fremdrift, hva ka je starte med?",
+      "category": "Inspiration",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I breathe, then I decide slowly",
+      "danish": "Jeg trækker vejret, så vælger jeg roligt.",
+      "transliteration": "Jeɡ TRÆKKER VEJRET, SÅ VÆLGER jeɡ RO-LIGT.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Balance feels like calm forward motion",
+      "danish": "Balance føles som rolig fremdrift.",
+      "transliteration": "BAL-ans FEEL-es SOM RO-lig FREM-drift.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I pause before I speak again",
+      "danish": "Jeg holder pause, før jeg taler igen.",
+      "transliteration": "Jeɡ HOL-der PAU-se, FØR jeɡ TA-ler I-GEN.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Even my inbox can wait a bit",
+      "danish": "Min indbakke kan også vente lidt.",
+      "transliteration": "MIN IND-baɡ-ke kan OGSÅ VÆN-te lidt.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I switch environment, not my goal",
+      "danish": "Jeg skifter miljø, ikke mit mål.",
+      "transliteration": "Jeɡ SKEF-ter MI-ljø, IK-ke MIT MÅL.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I let stress pass through, not stay",
+      "danish": "Jeg lader stress passere, ikke blive hængende.",
+      "transliteration": "Jeɡ LA-der STRESS PAS-sere, IK-ke BLIVE HÆN-gende.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "My shoulders drop, my focus returns",
+      "danish": "Skuldrene falder, og mit fokus kommer tilbage.",
+      "transliteration": "SKULD-re-ne FAL-der, OG MIT FO-KUS KOM-mer TIL-bage.",
+      "category": "Balance",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I’ll take the trash out now.",
+      "danish": "Jeg tager skraldet ud nu.",
+      "transliteration": "YEG TA-ger skaLdet UD nu",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Can we put shoes away properly?",
+      "danish": "Kan vi sætte skoene på plads?",
+      "transliteration": "kan vi SE-te skoene PA plads",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Let’s do family chores after dinner.",
+      "danish": "Lad os tage familie-chore efter middagen.",
+      "transliteration": "LAD os TA-ge FAM-ilie chOrer ef-ter MID-dag-en",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Who wants to wash the dishes?",
+      "danish": "Hvem vil vaske opvasken?",
+      "transliteration": "HVem vil VAS-ke OP-vask-en",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "I’ll check homework, then we relax.",
+      "danish": "Jeg tjekker lektierne, så slapper vi af.",
+      "transliteration": "YEG tjek-ker lek-tie-erne, sÅ slAp-per vi aF",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "The house smells like cinnamon today.",
+      "danish": "Huset dufter af kanel i dag.",
+      "transliteration": "HU-set DUF-ter af ka-nel i dag",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T11:06:58.126009"
+    },
+    {
+      "english": "Let’s refill the water bottles now.",
+      "danish": "Lad os fylde vandflaskerne op nu.",
+      "transliteration": "LAD os FYlde VANd-flas-kER-ne op NU",
+      "category": "Family & Home",
+      "generated_at": "2026-12-28T11:06:58.126009"
     }
   ],
-  "last_updated": "2026-12-27T10:01:25.499322"
+  "last_updated": "2026-12-28T11:06:58.126009"
 }
