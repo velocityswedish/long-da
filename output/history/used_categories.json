@@ -1635,7 +1635,39 @@
     {
       "category": "Joy",
       "date": "2026-12-29"
+    },
+    {
+      "category": "Happiness",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Forgiveness",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Motivation",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Agreeing & Disagreeing",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-30"
     }
   ],
-  "last_updated": "2026-12-29T10:43:37.484946"
+  "last_updated": "2026-12-30T10:31:19.801672"
 }

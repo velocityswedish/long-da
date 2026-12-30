@@ -36815,7 +36815,399 @@
       "transliteration": "Jeg er takNEMmelig, og KROppen siger JA",
       "category": "Joy",
       "generated_at": "2026-12-29T10:43:37.455152"
+    },
+    {
+      "english": "I breathe out the day, gently",
+      "danish": "Jeg puster dagen ud, blidt",
+      "transliteration": "jeg puster daGEN ud, BLidt",
+      "category": "Happiness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I notice one color that comforts me",
+      "danish": "Jeg lægger mærke til en farve, der trøster mig",
+      "transliteration": "jeg lægGER mærke til en FARve, der TRØster mig",
+      "category": "Happiness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I stop scrolling and feel present",
+      "danish": "Jeg stopper med at scrolle, og er til stede",
+      "transliteration": "jeg STOPper med at SKROLle, og er til STede",
+      "category": "Happiness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I say yes to one small task",
+      "danish": "Jeg siger ja til én lille opgave",
+      "transliteration": "jeg SIger ja til én LILle OPgave",
+      "category": "Happiness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I choose a warm drink and smile",
+      "danish": "Jeg vælger en varm drik, og smiler",
+      "transliteration": "jeg Vælger en VArm drik, og SMILER",
+      "category": "Happiness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I ask, what do I need right now",
+      "danish": "Jeg spørger mig selv, hvad jeg har brug for lige nu",
+      "transliteration": "jeg SPØrger mig selv, hvad jeg har BRUG for LIGE NU",
+      "category": "Happiness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I let my shoulders drop, slowly",
+      "danish": "Jeg lader skuldrene falde, langsomt",
+      "transliteration": "jeg laDER SKULdrEne FALde, LANGsomt",
+      "category": "Happiness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Thanks for apologizing, I accept it.",
+      "danish": "Tak for din undskyldning, jeg accepterer den.",
+      "transliteration": "Tak for din undSKYL dning, jeg ak sep te rer den.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I hear you, but I need time.",
+      "danish": "Jeg hører dig, men jeg har brug for tid.",
+      "transliteration": "Jeg HOERer dig, men jeg har BRUG for tid.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "We can talk again, gently.",
+      "danish": "Vi kan tale sammen igen, stille og roligt.",
+      "transliteration": "Vi kan TALE sam men igen, STIL le og RO ligt.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I forgive you, no more replaying.",
+      "danish": "Jeg tilgiver dig, jeg kører ikke det igen.",
+      "transliteration": "Jeg tilgi ver dig, jeg KØRer ikke det IGen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I choose calm, not conflict.",
+      "danish": "Jeg vælger ro frem for konflikt.",
+      "transliteration": "Jeg VAElger RO frem for KON flikt.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "You can start fresh with me.",
+      "danish": "Du kan starte forfra med mig.",
+      "transliteration": "Du kan STAR te for FRA med mig.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I forgive you, and we rebuild slowly.",
+      "danish": "Jeg tilgiver dig, og vi bygger langsomt op igen.",
+      "transliteration": "Jeg tilgi ver dig, og vi BYG ger LANG somt op igen.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Do you have vegetarian broth?",
+      "danish": "Har I vegetarisk bouillon?",
+      "transliteration": "Har I VEgeTARisk BOUil-lon",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "What comes with the burger?",
+      "danish": "Hvad følger med burgeren?",
+      "transliteration": "HVAD føl-ger med BUR-geren",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I can be seated at the bar?",
+      "danish": "Kan jeg sidde ved baren?",
+      "transliteration": "Kan jeg SI-de ved BA-ren",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Can I get a mug of water?",
+      "danish": "Kan jeg få et krus vand?",
+      "transliteration": "Kan jeg få et KRUS vand",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Could I switch to a salad?",
+      "danish": "Kan jeg bytte til en salat?",
+      "transliteration": "Kan jeg BYT-te til en sa-LAT",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Do you have any dairy-free options?",
+      "danish": "Har I nogle muligheder uden mejeri?",
+      "transliteration": "Har I NOG-le muLIG-heder U-den MEJE-ri",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Is there a kids menu available?",
+      "danish": "Har I en børnemenu?",
+      "transliteration": "Har I en BØRN-e-me-nu",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Thanks for always showing up for me",
+      "danish": "Tak, fordi du altid dukker op for mig",
+      "transliteration": "TAK, fordi DU ALtid DUkker OP for MIG",
+      "category": "Friendship",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I can be messy, and you get it",
+      "danish": "Jeg kan være rodet, og du forstår det",
+      "transliteration": "JEG kan være ROdet, og DU forstår det",
+      "category": "Friendship",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "We talk, and my head clears",
+      "danish": "Vi taler sammen, og mit hoved falder til ro",
+      "transliteration": "VI taLER samMEN, og MIT HOVED falDER til RO",
+      "category": "Friendship",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Your friendship feels like real home",
+      "danish": "Dit venskab føles som et rigtigt hjem",
+      "transliteration": "DIT VENskab FØles som et rigTIGT hjem",
+      "category": "Friendship",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "You listen first, then you help",
+      "danish": "Du lytter først, og så hjælper du",
+      "transliteration": "DU LYTter FØRST, og SÅ HJÆLPER du",
+      "category": "Friendship",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I love how you call me out",
+      "danish": "Jeg kan lide, at du siger det lige ud til mig",
+      "transliteration": "JEG kan LIDE, at DU SIGer det LIge UD til MIG",
+      "category": "Friendship",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "When I doubt, you steady my feet",
+      "danish": "Når jeg tvivler, står du fast ved siden af mig",
+      "transliteration": "NÅR JEG TvivLER, står DU FAST ved SIden af MIG",
+      "category": "Friendship",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "When in doubt, review yesterday’s wins.",
+      "danish": "Når du tvivler, så gennemgå dine sejre fra i går.",
+      "transliteration": "når du TVIVLER, så genNEMGÅ dine SEJRE fra i GÅR",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Motivation loves a simple plan.",
+      "danish": "Motivation elsker en enkel plan, ikke en stor idé.",
+      "transliteration": "moTIva tion elSKER en enKEL plan, ikke en stor iDÉ",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Talk to your brain like a friend.",
+      "danish": "Tal til din hjerne, som var den din ven.",
+      "transliteration": "tal til din HJERNE, som VAR den din VEN",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Make the first step embarrassingly easy.",
+      "danish": "Gør det første skridt pinligt nemt.",
+      "transliteration": "GØR det førSTE SKRIDT PINLIGT NEMT",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Keep your goals visible, not heavy.",
+      "danish": "Hold dine mål synlige, ikke tunge.",
+      "transliteration": "hold diNE MÅL SYNLIGE, ikke TUNGE",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Choose one thing you can finish today.",
+      "danish": "Vælg én ting, du kan nå at gøre færdig i dag.",
+      "transliteration": "vælg Én ting, du kan NÅ at GØRE FÆRdig i DAG",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "After effort, allow a short break.",
+      "danish": "Efter en indsats, giv dig selv en lille pause.",
+      "transliteration": "efTER en INDsats, giv dig selv en LIL le PAUSE",
+      "category": "Motivation",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "What happens at a Danish julefrokost?",
+      "danish": "Hvad sker der til en dansk julefrokost, egentlig?",
+      "transliteration": "HVAD sker der til en DANSK YULE-FRO-KOST, EGENTLIG",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Do people bring a small gift for hosts?",
+      "danish": "Skal man medbringe en lille gave til værten?",
+      "transliteration": "SKAL man MEDBRINGE en LIL-le gave til VÆRT-en",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Is there a tradition of greeting with hugs?",
+      "danish": "Er der en tradition for at hilse med kram?",
+      "transliteration": "ER der en TRADITION for at HIL-se med KRAM",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "How do Danes celebrate Confirmation day?",
+      "danish": "Hvordan fejrer man konfirmation her?",
+      "transliteration": "HVISdan man FEJR-er kon-fir-ma-ti-on HER",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Do people read in husramme at Christmas?",
+      "danish": "Læsser man højt i husramme om julen?",
+      "transliteration": "LÆ-ser man HØJT i HUS-ram-me om YUL-en",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "What is the usual way to bless bread?",
+      "danish": "Hvordan siger man godmorgen og velsigner brødet?",
+      "transliteration": "HWI-dan si-ger man GODE-mor-gen og VEL-SIGN-er BRØD-et",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Do neighbors ring bells on special mornings?",
+      "danish": "Ringer man med på bestemte morgener i julen?",
+      "transliteration": "RIN-ger man med på BESTEM-te mor-ge-ner i YUL-en",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I agree, and that's my view too.",
+      "danish": "Jeg er enig, og det er også min opfattelse.",
+      "transliteration": "Jeg er ENIG, og det er også min OPFATTELSE.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "No, I don't buy it at all.",
+      "danish": "Nej, det køber jeg ikke helt.",
+      "transliteration": "Nej, det KØBER jeg ikke helt.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "That's sensible, I can support it.",
+      "danish": "Det er fornuftigt, jeg kan godt støtte det.",
+      "transliteration": "Det er FORNUFTIGT, jeg kan godt STØTTE det.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I see where you're coming from.",
+      "danish": "Jeg forstår godt, hvor du kommer fra.",
+      "transliteration": "Jeg forSTÅR godt, hvor du KOMMER fra.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I partly agree, but not fully.",
+      "danish": "Jeg er delvist enig, men ikke helt.",
+      "transliteration": "Jeg er DELVIST enig, men ikke helt.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "That's a strong argument, honestly.",
+      "danish": "Det er et stærkt argument, ærligt talt.",
+      "transliteration": "Det er et STRÆKT argument, ÆRLIGT talt.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I think we should try a different approach.",
+      "danish": "Jeg tror, vi skal prøve en anden tilgang.",
+      "transliteration": "Jeg TROR, vi skal PRØVE en ANDEN tilGANG.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "To new friends, let’s celebrate",
+      "danish": "Til nye venner, lad os fejre",
+      "transliteration": "Til nye VENner, lad os FEJre",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Happy birthday, drink up everyone!",
+      "danish": "Glædelig fødselsdag, skål og drik op!",
+      "transliteration": "GLÆdelig FØDselsdag, SKÅL og DRIK op",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Where’s the confetti, I’m ready!",
+      "danish": "Hvor er konfettien, jeg er klar!",
+      "transliteration": "HVOR er konFETtien, jeg er KLAR",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Cheers to surviving today and thriving",
+      "danish": "Skål for at overleve i dag og trives",
+      "transliteration": "Skål for at overLEVE i DAG og TRIVES",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "I brought plates, anyone need one?",
+      "danish": "Jeg har bragt tallerkener, har du brug for en?",
+      "transliteration": "JEg har BRAGt TAl ler kener, har du BRUG for en",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Let’s make a toast to the hosts",
+      "danish": "Lad os skåle for værterne",
+      "transliteration": "Lad os SKÅle for VÆrterne",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-30T10:31:19.775756"
+    },
+    {
+      "english": "Someone start the anthem, please!",
+      "danish": "Nogen må starte nationalsangen, tak",
+      "transliteration": "NOGen må starTE nationalsANgen, TAK",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-30T10:31:19.775756"
     }
   ],
-  "last_updated": "2026-12-29T10:43:37.455152"
+  "last_updated": "2026-12-30T10:31:19.775756"
 }
