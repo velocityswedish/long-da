@@ -1667,7 +1667,39 @@
     {
       "category": "Celebrations & Parties",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Phone Calls & Messages",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T10:31:19.801672"
+  "last_updated": "2026-12-31T10:30:38.999596"
 }
