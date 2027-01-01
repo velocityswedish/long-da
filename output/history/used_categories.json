@@ -1699,7 +1699,39 @@
     {
       "category": "Patience",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Creativity",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Success",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Coffee Shop & Bakery",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Positive Life",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T10:30:38.999596"
+  "last_updated": "2027-01-01T10:53:58.729122"
 }
