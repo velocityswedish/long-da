@@ -1731,7 +1731,39 @@
     {
       "category": "Positive Life",
       "date": "2027-01-01"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Love",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Growth",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Confidence",
+      "date": "2027-01-02"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2027-01-02"
     }
   ],
-  "last_updated": "2027-01-01T10:53:58.729122"
+  "last_updated": "2027-01-02T10:07:59.906731"
 }

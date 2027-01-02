@@ -37991,7 +37991,399 @@
       "transliteration": "jeg DRIKker VAND, og jeg NULstilLER mig SELV",
       "category": "Positive Life",
       "generated_at": "2027-01-01T10:53:58.695390"
+    },
+    {
+      "english": "What’s the point of this, really?",
+      "danish": "Hvad er meningen med det her, egentlig?",
+      "transliteration": "Hvad er MENINGEN med det HER, EGENTLIG?",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "How will this help us next?",
+      "danish": "Hvordan hjælper det os fremadrettet?",
+      "transliteration": "Hvordan HJÆLPER det os FREMADRETTET?",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "What result should I expect?",
+      "danish": "Hvilket resultat skal jeg regne med?",
+      "transliteration": "HVILKET RESULTAT skal jeg REGNE med?",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Is this for efficiency or quality?",
+      "danish": "Er det her mest for effektivitet eller kvalitet?",
+      "transliteration": "ER det her MEST for EFFEKTIVITET eller KVALITET?",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "What decision does this enable?",
+      "danish": "Hvilken beslutning skal det gøre muligt?",
+      "transliteration": "HVILKEN BESLUTNING skal det GØRE muligt?",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "What would count as a win?",
+      "danish": "Hvornår ved vi, at det lykkes?",
+      "transliteration": "HVORNÅR ved vi, at det LYKKES?",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Who is this ultimately for?",
+      "danish": "Hvem er det her egentlig for?",
+      "transliteration": "HVEM er det her EGENTLIG for?",
+      "category": "Purpose",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Can I add money to my account",
+      "danish": "Kan jeg sætte penge ind på min konto,",
+      "transliteration": "KAN jeg saette PENGE ind paa min KONto,",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I want to check my account balance",
+      "danish": "Jeg vil gerne tjekke saldoen på min konto,",
+      "transliteration": "JEG vil GERNE tjekke SAldoen paa min KONto,",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "How do I order a new cheque book",
+      "danish": "Hvordan bestiller jeg en hæfte med checks,",
+      "transliteration": "HJORdan beSTIl'ER jeg en HÆfte med CHEcks,",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "What fees apply to ATM withdrawals",
+      "danish": "Hvilke gebyrer gælder ved hævninger i en automat,",
+      "transliteration": "HVilke geBYrer GAlder ved HÆvninger i en auTOmat,",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "My card was declined, what now",
+      "danish": "Mit kort blev afvist, hvad gør jeg nu,",
+      "transliteration": "MIT kort blev afVIST, hvad GØR jeg NU,",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "How can I track my transfer status",
+      "danish": "Hvordan kan jeg følge med i min overførsel,",
+      "transliteration": "HJORdan kan JEG følGE med i min oVerFØRsel,",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Can you change my limit for online buys",
+      "danish": "Kan I hæve min grænse for online køb,",
+      "transliteration": "KAN I HÆve min GRÆnse for ONline KØb,",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Let s set a meeting point",
+      "danish": "Lad os aftale et mødested.",
+      "transliteration": "Lad os AFtaale et MOEDested.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "What time should we actually start",
+      "danish": "Hvad tid skal vi starte helt konkret.",
+      "transliteration": "Hvad tid SKAL vi STArte HElt KONkret.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "We need a realistic end time",
+      "danish": "Vi skal også finde en realistisk sluttid.",
+      "transliteration": "Vi SKAL også FINde en reaLISk sluttid.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Can you send me the details",
+      "danish": "Kan du sende mig detaljerne, når du kan.",
+      "transliteration": "Kan du SENde mig deTALjerne, naar du KAAn.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Let s check opening hours first",
+      "danish": "Lad os lige tjekke åbningstiderne først.",
+      "transliteration": "Lad os LIGE tjekKE aBningSTIderne FØrst.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Should we plan for traffic delays",
+      "danish": "Skal vi regne med trafikprop, når vi kører.",
+      "transliteration": "SKAL vi REGne med TRaFIKprop, naar vi KØrer.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I m free after work, how about",
+      "danish": "Jeg er ledig efter arbejde, hvad med dig.",
+      "transliteration": "JEG er LEdiG EFter arBEjde, hvad med dig.",
+      "category": "Making Plans",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I want your arms around me",
+      "danish": "Jeg vil have dine arme om mig",
+      "transliteration": "JeG vil HAVE diNE ARme om MIg",
+      "category": "Love",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Stay close, even in silence",
+      "danish": "Bliv tæt på, også når vi er stille",
+      "transliteration": "Bliv TÆT på, OGSÅ nåR vi ER stilLE",
+      "category": "Love",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Let’s build trust, not just romance",
+      "danish": "Lad os bygge tillid, ikke bare romantik",
+      "transliteration": "LaD os BYgge tilLID, ikke BARe romANtik",
+      "category": "Love",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Your kindness makes me soften",
+      "danish": "Din venlighed får mig til at blødgøre",
+      "transliteration": "Din VE NligHED får mig til at BLØDgøre",
+      "category": "Love",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I want us to keep learning",
+      "danish": "Jeg vil have, at vi bliver ved med at lære",
+      "transliteration": "JeG vil HAve, at vi BLIver ved med at LÆre",
+      "category": "Love",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Hold my gaze, I’m here",
+      "danish": "Hold blikket på mig, jeg er her",
+      "transliteration": "HoLD BLikket på MIG, jeG ER her",
+      "category": "Love",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "You make room for my dreams too",
+      "danish": "Du giver også plads til mine drømme",
+      "transliteration": "Du GIver OGSÅ PLADS til miNE DRØmme",
+      "category": "Love",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I learn faster with small experiments",
+      "danish": "Jeg lærer hurtigere med små eksperimenter",
+      "transliteration": "Jeg LÆRer HURtiGERE med SMÅ ekspeRiMENter",
+      "category": "Growth",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I try again, kinder to myself",
+      "danish": "Jeg prøver igen, og taler mildere til mig selv",
+      "transliteration": "Jeg PRØver Igen, og TAler MIldere til MIG selv",
+      "category": "Growth",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I track habits, not just moods",
+      "danish": "Jeg følger mine vaner, ikke kun mine humørskift",
+      "transliteration": "Jeg FØLger miNE VAner, ikke KUN miNE HU-MØrskift",
+      "category": "Growth",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "One new habit starts today, quietly",
+      "danish": "En ny vane starter i dag, stille og roligt",
+      "transliteration": "En NY vaNE starTER i DAg, SkiiTte og ROliGT",
+      "category": "Growth",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I swap perfection for useful practice",
+      "danish": "Jeg bytter perfektion ud med brugbar øvelse",
+      "transliteration": "Jeg BYtter perFekTion UD med BRUgbAR ØVElse",
+      "category": "Growth",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I grow by asking better questions",
+      "danish": "Jeg vokser ved at stille bedre spørgsmål",
+      "transliteration": "Jeg VOKser BY at STILle BEdre SPØrgsMÅl",
+      "category": "Growth",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I focus on progress, not comparisons",
+      "danish": "Jeg fokuserer på fremgang, ikke sammenligninger",
+      "transliteration": "Jeg foKUseRer på FREMgang, ikke samMENlignINger",
+      "category": "Growth",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I test new hiking routes on weekends",
+      "danish": "Jeg tester nye vandreruter i weekenden,",
+      "transliteration": "Jeg tESTer nye vandreRUTer i weKENDen",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I practice stand-up jokes with friends",
+      "danish": "Jeg øver stand-up jokes med mine venner,",
+      "transliteration": "Jeg Øver stand-up JOks med mi-ne VEnner",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I join a weekly improv class",
+      "danish": "Jeg går til et ugentligt improv-kursus,",
+      "transliteration": "Jeg GÅr til et uGEnTligt imPROv KURsus",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I bake cinnamon buns for my coworkers",
+      "danish": "Jeg bager kanelboller til mine kolleger,",
+      "transliteration": "Jeg BAger KAnelBOller til mi-ne KOLle-ger",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I try pottery, slowly learning the wheel",
+      "danish": "Jeg prøver keramik, og lærer langsomt at bruge drejeskiven,",
+      "transliteration": "Jeg PRøver keRAMik, og LÆrer LANGsomt at BRUge DREjeSKIven",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I play board games with my family",
+      "danish": "Jeg spiller brætspil med min familie,",
+      "transliteration": "Jeg SPIller BRÆtspil med mi-n FAmi-lie",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I start a weekend DIY mini project",
+      "danish": "Jeg går i gang med et lille DIY-projekt i weekenden,",
+      "transliteration": "Jeg GÅr i GANG med et lil-le DIY proJEKT i weKENDen",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I’ll be okay even if it wobbles.",
+      "danish": "Jeg har det fint, selv når det vakler.",
+      "transliteration": "je har det FINNT, SELV når det VAKLER",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I can start messy and fix it.",
+      "danish": "Jeg kan starte rodet, og rette det senere.",
+      "transliteration": "je kan STARTE ROdet, og RETTE det SEInere",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "My voice is welcome here.",
+      "danish": "Min stemme er velkommen her.",
+      "transliteration": "min STEMME er VELkommen HER",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I trust my focus, not my fear.",
+      "danish": "Jeg stoler på min fokus, ikke min frygt.",
+      "transliteration": "je STOLER på min FOKUS, ikke min FRYGT",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I can handle feedback without collapsing.",
+      "danish": "Jeg kan tage feedback uden at gå i stykker.",
+      "transliteration": "je kan TAge FEEDBACK UDEN at gå i STYKker",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I ask, then I act. That’s it.",
+      "danish": "Jeg spørger først, og så gør jeg det.",
+      "transliteration": "je SPØRger først, og SÅ GØR jeg det",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "I choose calm, then I move forward.",
+      "danish": "Jeg vælger ro, og så går jeg videre.",
+      "transliteration": "je VÆLger RO, og SÅ går je VIDere",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Do you have a price match?",
+      "danish": "Kan I matche prisen for mig?",
+      "transliteration": "KAN i MATCH-e prisen for mig",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "What discounts are on today?",
+      "danish": "Hvilke rabatter har I kørende i dag?",
+      "transliteration": "HVILKE raBAT-ter har I KØREN-de i DAG",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Is it on sale right now?",
+      "danish": "Er den på tilbud lige nu?",
+      "transliteration": "ER den på TIL-BUD LI-ge nu",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Do you accept mobile pay here?",
+      "danish": "Kan jeg betale med MobilePay her?",
+      "transliteration": "KAN jeg beTA-le med MOB-il-pay her",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Do you have a receipt printer?",
+      "danish": "Kan I udskrive en kvittering?",
+      "transliteration": "KAN I udSKRIV-e en KVIT-ter-ing",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Is the price per unit or total?",
+      "danish": "Er prisen pr. stk. eller i alt?",
+      "transliteration": "ER pri-sen pr stk el-ler i ALT",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-02T10:07:59.871620"
+    },
+    {
+      "english": "Does this include VAT in Denmark?",
+      "danish": "Er moms inkluderet i prisen her?",
+      "transliteration": "ER MOMS in-klu-DER-et i PRI-sen her",
+      "category": "Shopping & Prices",
+      "generated_at": "2027-01-02T10:07:59.871620"
     }
   ],
-  "last_updated": "2027-01-01T10:53:58.695390"
+  "last_updated": "2027-01-02T10:07:59.871620"
 }
